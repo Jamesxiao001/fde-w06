@@ -1,0 +1,13 @@
+# query_metrics follows the independent metrics path.
+p, hq_member_ops, tool:member_cohort, call
+p, hq_member_ops, tool:get_member, call
+p, hq_member_ops, tool:member_relations, call
+p, hq_member_ops, tool:retrieve_knowledge, call
+p, region_manager, tool:member_cohort, call
+p, region_manager, tool:get_member, call
+p, region_manager, tool:member_relations, call
+p, region_manager, tool:retrieve_knowledge, call
+p, store_manager, tool:member_cohort, call
+p, store_manager, tool:get_member, call
+p, store_manager, tool:member_relations, call
+p, store_manager, tool:retrieve_knowledge, call

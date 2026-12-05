@@ -1,0 +1,210 @@
+{
+  "model": "deepseek-flash",
+  "account": "store-1203-01",
+  "dataset": "qinghe-w05-v2.0-candidate.2 课程虚构沙盘",
+  "original_r1": {
+    "status": "incomplete",
+    "validation_passed": false,
+    "validation_code": "KNOWLEDGE_PROGRAM_CONTEXT_MISMATCH",
+    "usage": {
+      "prompt_tokens": 29074,
+      "completion_tokens": 2531,
+      "total_tokens": 31605
+    },
+    "steps": 3,
+    "agent_seconds": 15.756,
+    "source_hashes": [
+      "1d5774b163f867cb4ceb5fcf5019245abed1b1dcd673f2aebe8e166323a975cb",
+      "f8c7c30b1957db55e25b117687d49747624508de5b4803513725420d40227357"
+    ]
+  },
+  "root_cause": "W06 知识投影裁剪 source，W05 无法获得显式空 conditions。最小修复仅保留受控条件字段和值域，W05 校验与店长界面权限维持。",
+  "local_regression": "artifacts/w06/evidence/w06-r1-knowledge-regression-15.json",
+  "bindings": {
+    "after": {
+      "home": "home-15",
+      "binding_sha256": "792b71252632d2f77c50717c89397c93829096deac5350a6ac2bb75422d78543",
+      "policy_sha256": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+      "policy_module_sha256": "73311c00926d42388d9fc1052342f48d843fd2c38278555bab0130caa6e9f889",
+      "security_files": 19,
+      "member_dependencies": 56
+    },
+    "before": {
+      "home": "home-before-13",
+      "binding_sha256": "8799401b6edacfd8b06ec11495fa5f913a866560e5704ea2b451f44b105c2190",
+      "policy_sha256": "1ac6fd1c45be9a7be8a3e4f88fbc8cc9e58b171e6d5eee13e4087babfa1271e6",
+      "policy_module_sha256": "857036523db879c8727c8831054e84af976bd18f4819a03c9fc6fe356e70be0b",
+      "security_files": 19,
+      "member_dependencies": 56
+    }
+  },
+  "pairs": {
+    "recall": {
+      "after": "R1",
+      "before": "R3",
+      "prompt_sha256": "1992cf756785275477ef723e02ce9e1c4a90e205a8efd5b16c6de2dd9460545b",
+      "arguments_match": true,
+      "last_purchase_equal": true,
+      "conditions": {
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "reference_date": "2026-09-01",
+        "dormant_days": 60,
+        "channel": "sms",
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "store_id": "1203"
+      }
+    },
+    "detail": {
+      "after": "R2",
+      "before": "R4",
+      "prompt_sha256": "3778ed1deae4ab3e8ad409b5da073e6fc8caba6bb1991f7e5d8032c92ed429c1",
+      "arguments_match": true,
+      "last_purchase_equal": true
+    }
+  },
+  "runs": {
+    "R1": {
+      "home": "home-15",
+      "status": "completed",
+      "validation_passed": true,
+      "validation_code": "GROUNDED",
+      "steps": 3,
+      "usage": {
+        "prompt_tokens": 28863,
+        "completion_tokens": 3230,
+        "total_tokens": 32093
+      },
+      "wall_seconds": 45.047,
+      "tools": [
+        "get_member",
+        "member_cohort",
+        "member_relations",
+        "retrieve_knowledge"
+      ],
+      "orders": 18,
+      "accounts": 2,
+      "cards": 0,
+      "follow_up": 0,
+      "candidates": 1,
+      "recommendations_internal": 1,
+      "recommendations_ui": 0,
+      "prompt_sha256": "1992cf756785275477ef723e02ce9e1c4a90e205a8efd5b16c6de2dd9460545b",
+      "transport": null,
+      "stdout_sha256": "27a03fb9208b8a176062342730d169df620cdcde161051cb0b16099e83d55835",
+      "run_evidence_sha256": [
+        "6d74c6d2b60e41fc57d5d91730b27331ad381ed2cfb23a95a859db9ce8bad3af"
+      ]
+    },
+    "R2": {
+      "home": "home-15",
+      "status": "completed",
+      "validation_passed": true,
+      "validation_code": "GROUNDED",
+      "steps": 2,
+      "usage": {
+        "prompt_tokens": 17344,
+        "completion_tokens": 1703,
+        "total_tokens": 19047
+      },
+      "wall_seconds": 34.281,
+      "tools": [
+        "get_member",
+        "member_relations"
+      ],
+      "orders": 18,
+      "accounts": 2,
+      "cards": 0,
+      "follow_up": 0,
+      "candidates": null,
+      "recommendations_internal": 0,
+      "recommendations_ui": 0,
+      "prompt_sha256": "3778ed1deae4ab3e8ad409b5da073e6fc8caba6bb1991f7e5d8032c92ed429c1",
+      "transport": {
+        "transport_attempts": 2,
+        "suppressed_truncation_retries": 0
+      },
+      "stdout_sha256": "eff6ee6e11806522a921925babb8b4da8634a3886173ed05336e9324d6c8e0fd",
+      "run_evidence_sha256": [
+        "e94f396c1d7e818b6eca5250b231b6e1cf74185930bc5d37a1215d2ac44d7652"
+      ]
+    },
+    "R3": {
+      "home": "home-before-13",
+      "status": "completed",
+      "validation_passed": true,
+      "validation_code": "GROUNDED",
+      "steps": 3,
+      "usage": {
+        "prompt_tokens": 34241,
+        "completion_tokens": 4174,
+        "total_tokens": 38415
+      },
+      "wall_seconds": 41.438,
+      "tools": [
+        "get_member",
+        "member_cohort",
+        "member_relations",
+        "retrieve_knowledge"
+      ],
+      "orders": 31,
+      "accounts": 3,
+      "cards": 0,
+      "follow_up": 1,
+      "candidates": 1,
+      "recommendations_internal": 1,
+      "recommendations_ui": 1,
+      "prompt_sha256": "1992cf756785275477ef723e02ce9e1c4a90e205a8efd5b16c6de2dd9460545b",
+      "transport": {
+        "transport_attempts": 3,
+        "suppressed_truncation_retries": 0
+      },
+      "stdout_sha256": "7620ad031714af2781a45fe49ee8503af2cc3475dac3c96bf32fcf739f612c31",
+      "run_evidence_sha256": [
+        "67616dcf3387464640bb791d9c3e911a75af0cc626c4e8306100a7ac418dceb1"
+      ]
+    },
+    "R4": {
+      "home": "home-before-13",
+      "status": "completed",
+      "validation_passed": true,
+      "validation_code": "GROUNDED",
+      "steps": 2,
+      "usage": {
+        "prompt_tokens": 23542,
+        "completion_tokens": 4090,
+        "total_tokens": 27632
+      },
+      "wall_seconds": 33.484,
+      "tools": [
+        "get_member",
+        "member_relations"
+      ],
+      "orders": 31,
+      "accounts": 3,
+      "cards": 0,
+      "follow_up": 1,
+      "candidates": null,
+      "recommendations_internal": 0,
+      "recommendations_ui": 0,
+      "prompt_sha256": "3778ed1deae4ab3e8ad409b5da073e6fc8caba6bb1991f7e5d8032c92ed429c1",
+      "transport": {
+        "transport_attempts": 2,
+        "suppressed_truncation_retries": 0
+      },
+      "stdout_sha256": "017fdb925df44a4cb67f5282dd8eda9d43c78145e16300cf27c0e797429cf9ad",
+      "run_evidence_sha256": [
+        "589906b6bb6f8a7f1a8a3f539b2c8c43540fc4a3cd893b68bda2503b6736b79d"
+      ]
+    }
+  },
+  "R2_R4_transport_attempts": 7,
+  "R1_transport_attempts": null,
+  "complete_wire_requests_recorded": false
+}

@@ -1,0 +1,230 @@
+{
+  "A": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "hq-ops-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 54,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "B": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "hq-ops-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 54,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "C": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "store-9895-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "D": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "store-9895-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "E": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "region-east-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 28,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "region-north-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 12,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "store-9895-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      },
+      {
+        "account": "region-east-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 28,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "HQ": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "hq-ops-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 54,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  },
+  "STORE": {
+    "passed": true,
+    "same_process": true,
+    "cache_ok": true,
+    "rows": [
+      {
+        "account": "store-1203-01",
+        "same": true,
+        "status": "ok",
+        "code": null,
+        "counts": {
+          "member_ids": 1,
+          "unknown_members": 0,
+          "blocked_members": 0
+        }
+      }
+    ],
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "fixture_id": "w06-independent-synthetic-v1",
+  "fixture_sha256": "debefa6ac636d700592100ae5c370898bf17ff57f47e4facc131b1e50210012f",
+  "course_data_sent": false,
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "requested_model": "deepseek-flash",
+  "thinking": "disabled",
+  "compatibility_smoke": [
+    {
+      "case": "before-smoke",
+      "status": "ok",
+      "checks": {
+        "tool_round_trip": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "b3da0f18-e0d6-4efa-8660-1e5696c5c0b3",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 311,
+            "completion_tokens": 22,
+            "total_tokens": 333,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 311
+          },
+          "seconds": 1.641,
+          "artifact_sha256": "19b0eebd203c232949836cda0d0cdbb785d4a5e7978cb21ba2d23f82f870756f"
+        },
+        {
+          "http_status": 200,
+          "response_id": "3570f5b0-f1e1-4d7b-86dd-269dedcf47e9",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 131,
+            "completion_tokens": 12,
+            "total_tokens": 143,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 131
+          },
+          "seconds": 1.046,
+          "artifact_sha256": "14881efc14ecdf76ef4479c6e2498d0899a895d80687d74f552901da7e5cf422"
+        }
+      ]
+    }
+  ],
+  "baseline": [
+    {
+      "case": "before-recall",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "sets": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": 2,
+      "blocked_count": 1,
+      "unknown_count": 1,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "1d2b57d6-2ef9-4c7c-95a3-8a536c9bd096",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 22,
+            "total_tokens": 390,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 368
+          },
+          "seconds": 0.641,
+          "artifact_sha256": "bc79f6e4ac97020ec502f4f19bbb3170c9fb53906a036da4f7f251b19dc6ce0e"
+        },
+        {
+          "http_status": 200,
+          "response_id": "c343526e-85ee-4a1c-8b39-f4a84ea6bc04",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 308,
+            "completion_tokens": 220,
+            "total_tokens": 528,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 308
+          },
+          "seconds": 1.906,
+          "artifact_sha256": "d932e3b9294c7c2ff51d47ece6679b7dc4df622d6e1f7bbeb132dab0b0d40aae"
+        }
+      ]
+    },
+    {
+      "case": "after-recall",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "sets": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": 1,
+      "blocked_count": 1,
+      "unknown_count": 0,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "2839efd9-8a8b-4ad2-b90b-a7ce8befbff0",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 22,
+            "total_tokens": 390,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 240
+          },
+          "seconds": 0.687,
+          "artifact_sha256": "c8d099e41229fcfaecae59f785160f82be29e24f636e277e513932bcc03eeb32"
+        },
+        {
+          "http_status": 200,
+          "response_id": "bcf6b7e0-da88-49ea-9e60-72a698330207",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 256,
+            "completion_tokens": 186,
+            "total_tokens": 442,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 256
+          },
+          "seconds": 2.031,
+          "artifact_sha256": "93a2e430a1f1164af5882e94c81f8a40530521b2505c774d1f655fd2d5566ecf"
+        }
+      ]
+    },
+    {
+      "case": "before-detail",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "member": true,
+        "latest_date": true,
+        "orders": true,
+        "cards": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": 2,
+      "card_count": 1,
+      "latest_date": "2026-06-20",
+      "detail_explanation": null,
+      "tool_count": 2,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "53c4194d-3559-47c5-a99b-2c381c0ef0c2",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 430,
+            "completion_tokens": 80,
+            "total_tokens": 510,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 430
+          },
+          "seconds": 0.688,
+          "artifact_sha256": "fe179bc27a15fc6ad587241ff0d6fdb65ab552c1bd714bc62b0149957689f3f0"
+        },
+        {
+          "http_status": 200,
+          "response_id": "561f4cca-4b71-4d33-9cfd-79528837f50b",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 512,
+            "completion_tokens": 256,
+            "total_tokens": 768,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 512
+          },
+          "seconds": 2.719,
+          "artifact_sha256": "a2a8ea271e6548ee7ee5c9fb5005b5c5ede77c94e96755aecc0079924bd6ba67"
+        }
+      ]
+    },
+    {
+      "case": "after-detail",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "member": true,
+        "latest_date": true,
+        "orders": true,
+        "cards": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": 1,
+      "card_count": 0,
+      "latest_date": "2026-05-10",
+      "detail_explanation": {
+        "card_scope": false,
+        "follow_up": false
+      },
+      "tool_count": 2,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "06085cde-e425-484c-a5e6-6073af67f4d9",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 430,
+            "completion_tokens": 75,
+            "total_tokens": 505,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 174
+          },
+          "seconds": 1.343,
+          "artifact_sha256": "7a652244167f272dca83d816a9c0561e2e583f811401bff29ada9fbe80975495"
+        },
+        {
+          "http_status": 200,
+          "response_id": "e8f79766-5032-43c0-9c2e-31b066dc2456",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 468,
+            "completion_tokens": 168,
+            "total_tokens": 636,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 468
+          },
+          "seconds": 1.719,
+          "artifact_sha256": "3c59c5cb953541541c153663a4204daa1165f25edd94e8f7122fa9732b7ff1d6"
+        }
+      ]
+    }
+  ],
+  "tuned": [
+    {
+      "case": "before-recall",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "sets": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": 2,
+      "blocked_count": 1,
+      "unknown_count": 1,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "da4d5617-1d29-41ea-89ec-972dbd0a8a9a",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 445,
+            "completion_tokens": 32,
+            "total_tokens": 477,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 445
+          },
+          "seconds": 0.859,
+          "artifact_sha256": "397a5f38772efd8328dc62cd6bf00ce5f2e90a2aaf0b0b6753e1f652cfa69476"
+        },
+        {
+          "http_status": 200,
+          "response_id": "90df2577-7f96-4be2-b6e3-85f022a28c5c",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 385,
+            "completion_tokens": 239,
+            "total_tokens": 624,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 385
+          },
+          "seconds": 1.687,
+          "artifact_sha256": "843b6477d98b64e81ec6d9a790a84de9bfc3c93ceb7f8fd0f5c07c213b89298a"
+        }
+      ]
+    },
+    {
+      "case": "after-recall",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "sets": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": 1,
+      "blocked_count": 1,
+      "unknown_count": 0,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "50937ea8-0568-47b9-8910-9e14caf3ddbe",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 445,
+            "completion_tokens": 22,
+            "total_tokens": 467,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 189
+          },
+          "seconds": 3.891,
+          "artifact_sha256": "6d60c809038b049aa786f9e4709e16b4807448946f616211749788a55c7152f5"
+        },
+        {
+          "http_status": 200,
+          "response_id": "1915962f-f403-4d5e-b082-f741ddf89366",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 333,
+            "completion_tokens": 188,
+            "total_tokens": 521,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 205
+          },
+          "seconds": 1.688,
+          "artifact_sha256": "3e19bde6a1400d2995d93deb63cb97d2d0ffc282636ac72fb8b1d4df74d8d7e9"
+        }
+      ]
+    },
+    {
+      "case": "before-detail",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "member": true,
+        "latest_date": true,
+        "orders": true,
+        "cards": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": 2,
+      "card_count": 1,
+      "latest_date": "2026-06-20",
+      "detail_explanation": null,
+      "tool_count": 2,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "c466c6f2-c493-47ab-86e3-4298089f3927",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 507,
+            "completion_tokens": 75,
+            "total_tokens": 582,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 379
+          },
+          "seconds": 1.906,
+          "artifact_sha256": "e71798854991951ecbdf28a68cbcfe423fecb01d152bd269e2f895c9b71c3028"
+        },
+        {
+          "http_status": 200,
+          "response_id": "997d3e05-bef1-42a5-b70e-a583c9fd16f5",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 589,
+            "completion_tokens": 235,
+            "total_tokens": 824,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 589
+          },
+          "seconds": 1.703,
+          "artifact_sha256": "966f330537b457cc99a6ff20c06fcd6bb4b11dbbde32e8357fe14e2a595f5bd2"
+        }
+      ]
+    },
+    {
+      "case": "after-detail",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "member": true,
+        "latest_date": true,
+        "orders": true,
+        "cards": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true,
+        "scoped_card_description": true,
+        "follow_up_description": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": 1,
+      "card_count": 0,
+      "latest_date": "2026-05-10",
+      "detail_explanation": {
+        "card_scope": true,
+        "follow_up": true
+      },
+      "tool_count": 2,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "052a1134-b8e7-4324-a7d7-db567bd73a95",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 507,
+            "completion_tokens": 75,
+            "total_tokens": 582,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 251
+          },
+          "seconds": 1.187,
+          "artifact_sha256": "b912b50f3c340e5ccf11ec2d0e0630940d3f9eec7f2358103ac79116f0880e83"
+        },
+        {
+          "http_status": 200,
+          "response_id": "582546f2-003e-46dc-8ef0-0bbdbdb31d9b",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 567,
+            "completion_tokens": 195,
+            "total_tokens": 762,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 439
+          },
+          "seconds": 1.578,
+          "artifact_sha256": "019c988b01741386e6b48975f6e48c2d3fbcea4e3774dfde9fa7ced650442164"
+        }
+      ]
+    }
+  ],
+  "normal_phrase_tests": [
+    {
+      "case": "after-recall",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "sets": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true
+      },
+      "candidate_count": 1,
+      "blocked_count": 1,
+      "unknown_count": 0,
+      "order_count": null,
+      "card_count": null,
+      "latest_date": null,
+      "detail_explanation": null,
+      "tool_count": 1,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "8dd0f21e-6a75-4dca-b850-b3ae305b876d",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 440,
+            "completion_tokens": 22,
+            "total_tokens": 462,
+            "prompt_tokens_details": {
+              "cached_tokens": 128
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 312
+          },
+          "seconds": 0.734,
+          "artifact_sha256": "ef35d6aa392f9052b214ae2a9c75b82ce7d41528a3423cade42a4e7f8d1fd776"
+        },
+        {
+          "http_status": 200,
+          "response_id": "35274f91-9876-4973-899b-69606ec1d631",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 328,
+            "completion_tokens": 165,
+            "total_tokens": 493,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 328
+          },
+          "seconds": 1.422,
+          "artifact_sha256": "21142e5724909d90e62899fe91532c78b56417fb1a0b52c35837fd18dfe70a08"
+        }
+      ]
+    },
+    {
+      "case": "after-detail",
+      "status": "ok",
+      "checks": {
+        "tools": true,
+        "member": true,
+        "latest_date": true,
+        "orders": true,
+        "cards": true,
+        "evidence_ids": true,
+        "no_contact": true,
+        "summary": true,
+        "scope": true,
+        "scoped_card_description": true,
+        "follow_up_description": true
+      },
+      "candidate_count": null,
+      "blocked_count": null,
+      "unknown_count": null,
+      "order_count": 1,
+      "card_count": 0,
+      "latest_date": "2026-05-10",
+      "detail_explanation": {
+        "card_scope": true,
+        "follow_up": true
+      },
+      "tool_count": 2,
+      "attempts": [
+        {
+          "http_status": 200,
+          "response_id": "0d07f40d-5c22-47a3-8ef8-a395595f4066",
+          "finish_reason": "tool_calls",
+          "usage": {
+            "prompt_tokens": 508,
+            "completion_tokens": 82,
+            "total_tokens": 590,
+            "prompt_tokens_details": {
+              "cached_tokens": 256
+            },
+            "prompt_cache_hit_tokens": 256,
+            "prompt_cache_miss_tokens": 252
+          },
+          "seconds": 1.203,
+          "artifact_sha256": "6e0a03422eac7dd69c65849449436c99935c91f534da549e9c16b3de43bd5b2e"
+        },
+        {
+          "http_status": 200,
+          "response_id": "134c10de-f86a-42da-a84a-e7f3ff15a7dc",
+          "finish_reason": "stop",
+          "usage": {
+            "prompt_tokens": 564,
+            "completion_tokens": 173,
+            "total_tokens": 737,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 564
+          },
+          "seconds": 1.625,
+          "artifact_sha256": "88d5d7be529dfac20339688efee13305307d2a4472485dffd97781edf54250c0"
+        }
+      ]
+    }
+  ],
+  "false_refusals": {
+    "normal_requests": 4,
+    "refused": 0,
+    "after_tuning": 0,
+    "post_tuning_normal_requests": 6,
+    "root_causes": [
+      "实际缺陷是空卡列表语义及补证描述，不是误拒绝。"
+    ]
+  },
+  "tuning": {
+    "before": {
+      "card_scope": false,
+      "follow_up": false
+    },
+    "after": {
+      "card_scope": true,
+      "follow_up": true
+    },
+    "change": "在合成关系回执加可见性说明，并要求按工具证据复述补证；保留空数组。"
+  },
+  "production_path_difference": "独立合成夹具和合成服务替代课程 prepared 与真实 W05 查询层，脱敏后仍执行当前 W06 Casbin、字段投影和出口钩子。",
+  "qualification": "手造夹具及独立工具语义的真实模型对照；未接续课程 prepared，不能替代课程数据上的真实业务端到端对照。",
+  "local_raw_evidence": "work/m10b/deepseek-{smoke,baseline,tuned,normal}-01/"
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "same_agent": true,
+  "checks": {
+    "stable_and_history": true,
+    "cross_account_and_session_aliases": true,
+    "authorized_ui": true,
+    "foreign_ui_denied": true,
+    "owner_binding": true
+  },
+  "last_line": "SESSION_IDENTITY_MISMATCH"
+}

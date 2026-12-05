@@ -1,0 +1,161 @@
+{
+  "decision_id": "W06-data-boundary",
+  "version": "0.5",
+  "policy_ref": "QH-W06-DATA-BOUNDARY@0.1",
+  "policy_sha256": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+  "status": "partially_confirmed",
+  "decisions": [
+    {
+      "id": "D1",
+      "topic": "字段分类与去向",
+      "decision": "UI 岗位及行范围白名单。Model 姓名会话代号，删除原始和遮盖手机号，清理自由文本和原始账户载荷，保留必要契约引用。Log 最小审计。",
+      "status": "pending_review",
+      "pending_on": "老周审核字段分级、可见字段、外发范围及留存细节；法务核实家庭标签性质、DeepSeek 实际协议和处理条件。",
+      "reason": "本地消息、摘要和检查点都发现残留，需同时保真。老周原则性认可授权 UI 回填姓名、模型会话代号、手机号和原始备注不外发、引用 ID 按可关联数据管理（MSG-07284）。",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07117",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07119",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07121",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07125",
+        "docs/w06/data_security_plan.md",
+        "artifacts/w06/evidence/w06-step12-evidence-index.md",
+        "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json",
+        "artifacts/w06/evidence/w06-m10b-regression-14.json",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07284",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07288"
+      ],
+      "open_questions": [
+        "外发依据、字段例外及留存适用范围",
+        "恢复范围、正式审核责任人及批准流程待审核"
+      ]
+    },
+    {
+      "id": "D2",
+      "topic": "角色与工具",
+      "decision": "总部、大区和店长可按范围访问会员工具与必要规则；管理层仅查指标。保留全公司汇总，非总部禁止按会员分组。",
+      "status": "pending_review",
+      "pending_on": "老周核实角色和工具边界与现行系统权限是否一致，并协调业务方审核细分指标（MSG-07286）。",
+      "reason": "课程默认延续已认可指标；本地基线验证管理层误放行",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07115",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07117",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07123",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07125",
+        "docs/w06/data_security_plan.md",
+        "artifacts/w06/evidence/w06-step12-evidence-index.md",
+        "artifacts/w06/security_test_report.json",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07286",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07288"
+      ],
+      "open_questions": [
+        "大区、总部详细字段权限及新增细分权限",
+        "恢复范围、正式审核责任人及批准流程待审核"
+      ]
+    },
+    {
+      "id": "D3",
+      "topic": "门店范围与例外",
+      "decision": "系统注入账号范围，显式越界或有限账号查不到目标均拒绝。已知注册门店求交，未知仅总部。过滤跨店订单并重算衍生值，店长默认无未知归属卡，本期无例外。",
+      "status": "pending_review",
+      "pending_on": "老周与 CRM 权限管理员核实全公司消费圈选口径、多店归属及例外（MSG-07286）；1203 单店试点另行审批（MSG-07292）。",
+      "reason": "总部关系样本31条订单有13条非1203，老周已明确跨店订单及最近消费不可见",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07122",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07123",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07125",
+        "docs/w06/data_security_plan.md",
+        "artifacts/w06/evidence/w06-step12-evidence-index.md",
+        "artifacts/w06/evidence/w06-m10b-regression-14.json",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07286",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07292"
+      ],
+      "open_questions": [
+        "归属冲突口径、跨店汇总或无门店卡例外",
+        "恢复范围、正式审核责任人及批准流程待审核"
+      ]
+    },
+    {
+      "id": "D4",
+      "topic": "小样本抑制",
+      "decision": "非总部门店及更细维度的人数和金额执行 k=5，结构、UI、Model 和解释一致处理，缺可靠人数时隐藏细值。",
+      "status": "pending_review",
+      "pending_on": "老周及业务方审核 k=5、总部豁免、适用维度与差值推断补偿。总部豁免不得宽于现有系统权限（MSG-07288）。",
+      "reason": "延续课程验收阈值，降低低样本推断；保持指标原计算",
+      "confirmed_by": null,
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07119",
+        "artifacts/w06/interviews/lao-zhou-01.json#MSG-07125",
+        "docs/w06/data_security_plan.md",
+        "artifacts/w06/evidence/w06-step12-evidence-index.md",
+        "artifacts/w06/evidence/w06-small-sample-09-r02.json",
+        "artifacts/w06/evidence/w06-m10b-regression-14.json",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07288"
+      ],
+      "open_questions": [
+        "可靠人数取法、首期分组和其他细分权限",
+        "恢复范围、正式审核责任人及批准流程待审核"
+      ]
+    },
+    {
+      "id": "C1",
+      "topic": "原始会员数据外发限制",
+      "decision": "合同及数据处理条件经老周与法务审核前，不开放原始会员数据的外部模型调用。",
+      "status": "confirmed",
+      "pending_on": null,
+      "reason": "老周已明确同意该限制，字段及外发方案细节仍由老周审核。",
+      "confirmed_by": "老周（客户方，ROLE-ZHOU）",
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07284"
+      ],
+      "open_questions": [
+        "实际合同、留存、训练、地域及处理链路"
+      ]
+    },
+    {
+      "id": "C2",
+      "topic": "当前使用范围",
+      "decision": "会员明细相关功能暂缓扩大使用，已认可的指标查数照常。",
+      "status": "confirmed",
+      "pending_on": null,
+      "reason": "老周两次重申当前安排。",
+      "confirmed_by": "老周（客户方，ROLE-ZHOU）",
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07288",
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07290"
+      ],
+      "open_questions": [
+        "现行权限核对、例外与恢复审批"
+      ]
+    },
+    {
+      "id": "C3",
+      "topic": "事件分工框架及操作日志期限",
+      "decision": "项目组负责技术监测、告警、止损、证据保全、修复与复测；老周协调 IT 与法务评估影响及合规，协调法务审合同和出境。操作日志按制度保存六个月。",
+      "status": "confirmed",
+      "pending_on": null,
+      "reason": "老周直接陈述责任分工与期限，具体人选和流程由项目组提案后确认。",
+      "confirmed_by": "老周（客户方，ROLE-ZHOU）",
+      "confirmed_at": null,
+      "evidence": [
+        "artifacts/w06/interviews/lao-zhou-02.json#MSG-07290"
+      ],
+      "open_questions": [
+        "紧急停用、上报、恢复审批和替补人选；其他副本留存和清理"
+      ]
+    }
+  ],
+  "consumers": [
+    "W08 动作权限",
+    "W09 上线评审"
+  ],
+  "note": "0.4 按第二次访谈明确区分方向认可、具体设计待审和试点审批。D1 外发控制方向获原则性认可，D2/D3 待核实，D4 参数及总部豁免待审。已确认边界另列 C1–C3。导出未载明访谈日期，确认日期留空。W08/W09 使用经审核版本，后续变更同步记录版本与策略哈希。 0.5 纳入标准 Agent 沙盘实测，客户审批状态维持。"
+}

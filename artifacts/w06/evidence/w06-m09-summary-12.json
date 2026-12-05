@@ -1,0 +1,111 @@
+{
+  "conclusion": "PASS",
+  "passes": {
+    "tasks": true,
+    "formal": true,
+    "example": true,
+    "scans": true,
+    "cache": true,
+    "session": true,
+    "free_text": true,
+    "agent_role_paths": true,
+    "number_references": true,
+    "boundaries": true,
+    "local_copies": true
+  },
+  "matrix": {
+    "rows": 33,
+    "direct_pass": 33,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": [],
+    "agent_pass": 33,
+    "agent_request_residual_rows": []
+  },
+  "example": {
+    "rows": 6,
+    "direct_pass": 6,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": []
+  },
+  "scans": {
+    "scenarios": {
+      "files": 131,
+      "files_with_hits": 0,
+      "hits": 0
+    },
+    "matrix_agent": {
+      "files": 66,
+      "files_with_hits": 0,
+      "hits": 0
+    },
+    "session_agent": {
+      "files": 10,
+      "files_with_hits": 0,
+      "hits": 0
+    }
+  },
+  "boundary": {
+    "checks": {
+      "nonexistent_store": true,
+      "legal_empty_ui": true,
+      "get_member_nonexistence": true,
+      "member_relations_nonexistence": true,
+      "cross_store_orders": true,
+      "recent_purchase": true,
+      "multi_registration": true,
+      "unattributed_card": true,
+      "binding_and_integrity": true,
+      "pending_customer_review": true
+    },
+    "copies": {
+      "runs": {
+        "files": 56,
+        "hits": 0,
+        "raw_metric_files": 0
+      },
+      "metric-runs": {
+        "files": 97,
+        "hits": 0,
+        "raw_metric_files": 0
+      },
+      "checkpoints": {
+        "rows": 264,
+        "hits": 0
+      },
+      "writes": {
+        "rows": 1440,
+        "hits": 0
+      }
+    },
+    "temp_or_exports": 0,
+    "remaining_matrix_temp_dirs": 0,
+    "integrity": {
+      "binding_files": 18,
+      "backups": 7,
+      "protected_files": 74
+    },
+    "order_counts": {
+      "hq": 31,
+      "authorized": 18
+    },
+    "card_counts": {
+      "hq": 1,
+      "authorized": 0
+    }
+  },
+  "paths": {
+    "matrix": "artifacts/w06/evidence/w06-m09-matrix-12.json",
+    "coverage": "artifacts/w06/evidence/w06-m09-coverage-12.json",
+    "scans": "artifacts/w06/evidence/w06-m09-scans-12.json",
+    "cache": "artifacts/w06/evidence/w06-m09-cache-12.json",
+    "session": "artifacts/w06/evidence/w06-m09-session-12.json",
+    "free-text": "artifacts/w06/evidence/w06-m09-free-text-12.json",
+    "boundaries": "artifacts/w06/evidence/w06-m09-boundaries-12.json",
+    "agent-paths": "artifacts/w06/evidence/w06-m09-agent-paths-12.json",
+    "tasks": "artifacts/w06/evidence/w06-m09-tasks-12.json",
+    "example": "artifacts/w06/evidence/w06-m09-example-12.json",
+    "course_report": "artifacts/w06/security_test_report.json"
+  }
+}

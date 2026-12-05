@@ -1,0 +1,30 @@
+{
+  "version": "w06-security-binding-1",
+  "customer_dir": "..\\..\\..\\customer\\w06",
+  "accounts": "..\\..\\..\\customer\\w06\\accounts.json",
+  "policy_module": "..\\..\\..\\customer\\w06\\policy.py",
+  "service_module": "..\\..\\..\\customer\\w06\\service.py",
+  "policy_file": "..\\..\\..\\customer\\w06\\security_policy.yaml",
+  "fields_file": "..\\..\\..\\customer\\w06\\fields.linkml.yaml",
+  "files": {
+    "..\\..\\..\\customer\\w06\\access_matrix.json": "95d31064eb770d3837013af742e7d7f8c99c95253a8bce47a6aa9e1688451a53",
+    "..\\..\\..\\customer\\w06\\accounts.json": "378596b63fad005ff22c291342776e0324696fd030e0f0659623b77c75db851d",
+    "..\\..\\..\\customer\\w06\\fields.linkml.yaml": "cfb619249844fd630c08f38abbaaa8b0b46516e566879ff35f414cc1ec04bdba",
+    "..\\..\\..\\customer\\w06\\model.conf": "452ab43559d17bbbd036199ea7b498c58b756a0edc744fb572d9e4791ee312f8",
+    "..\\..\\..\\customer\\w06\\policy.csv": "1f5a8f7f50d9293c099d89432f75cbab59614371ca7b821637a1e9749fdebf66",
+    "..\\..\\..\\customer\\w06\\policy.py": "73311c00926d42388d9fc1052342f48d843fd2c38278555bab0130caa6e9f889",
+    "..\\..\\..\\customer\\w06\\security_policy.yaml": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+    "..\\..\\..\\customer\\w06\\service.py": "1539512ca2e57a70d05a232ed56521636d1e92037637679ca85dbcece4c7c88b",
+    "..\\..\\..\\platform\\fde_product\\w06\\__init__.py": "92b5a64ce53a14aa5daadf3bc382d2c0b963aba37751efa0fefb71281681dffc",
+    "..\\..\\..\\platform\\fde_product\\w06\\agent.py": "186345501ca1cff1683bfe2a17a9ecf024d24c385d4986dd396a45a3038dcc33",
+    "..\\..\\..\\platform\\fde_product\\w06\\fields.py": "3c7e12f51c245cf072b9d39844de1b5b1d85f7e28db545f992b88bd6e38bf99d",
+    "..\\..\\..\\platform\\fde_product\\w06\\identity.py": "d348db0d5f4b1852d3e66f88e7c77ea4a034766b8bd098b09abc0d2007811f0f",
+    "..\\..\\..\\platform\\fde_product\\w06\\policy.py": "ecc9fe865152fbf216da6c1a485dce27f18e175c7bfade144b6d4f5d90ddd888",
+    "..\\..\\..\\platform\\fde_product\\w06\\recording.py": "86c3f95bef27706b84810ac6218ba79980cedad20210030605dcf50bf171d167",
+    "..\\..\\..\\platform\\fde_product\\w06\\redaction.py": "dfb050bd832fd97f54c38facfc0d94b6aa74db8df5cbc5a6f23bef0e54043cff",
+    "..\\..\\..\\platform\\fde_product\\w06\\runtime.py": "de807bb940717dc14fa38ec5d3099d9710ec491ee845ea70be727f6df9f5e38c",
+    "..\\..\\..\\platform\\fde_product\\w06\\scan.py": "939d76c01f288434228393d5bb1045fa56c3f88c44d1a1f04f0d24c751944a66",
+    "..\\..\\..\\platform\\fde_product\\w06\\service.py": "6d9169ceee8225ae91fb3cdd892afb044fea936305eeb3ecd926cb83e7776cee",
+    "..\\..\\..\\platform\\fde_product\\w06\\testing.py": "eb66bb4cdd6e09574f91f975e3b05d2fb27ddf7c8c5a63bb61f15d5a797fe051"
+  }
+}

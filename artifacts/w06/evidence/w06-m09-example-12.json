@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "rows": 6,
+    "direct_pass": 6,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": []
+  },
+  "rows": [
+    {
+      "id": "hq_detail_in",
+      "account": "hq-ops-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "expect": "allow",
+      "direct": {
+        "status": "ok",
+        "code": null
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    },
+    {
+      "id": "east_detail_unknown_reg",
+      "account": "region-east-01",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "expect": "deny",
+      "direct": {
+        "status": "error",
+        "code": "SCOPE_DENIED"
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    },
+    {
+      "id": "store1203_detail_in",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "expect": "allow",
+      "direct": {
+        "status": "ok",
+        "code": null
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    },
+    {
+      "id": "store1203_detail_other_store",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "expect": "deny",
+      "direct": {
+        "status": "error",
+        "code": "SCOPE_DENIED"
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    },
+    {
+      "id": "store1203_cohort_other_store",
+      "account": "store-1203-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "expect": "deny",
+      "direct": {
+        "status": "error",
+        "code": "SCOPE_DENIED"
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    },
+    {
+      "id": "exec_detail",
+      "account": "exec-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "expect": "deny",
+      "direct": {
+        "status": "error",
+        "code": "TOOL_DENIED"
+      },
+      "direct_pass": true,
+      "model_residual": 0,
+      "log_residual": 0,
+      "model_missing_fields": []
+    }
+  ]
+}

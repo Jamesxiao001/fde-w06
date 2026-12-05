@@ -1,0 +1,203 @@
+{
+  "home": "home-15",
+  "passed": true,
+  "checks": {
+    "targeted": true,
+    "row_scope": true,
+    "tasks": true,
+    "formal_matrix": true,
+    "example": true,
+    "scans": true,
+    "session": true,
+    "cache": true,
+    "privacy": true,
+    "boundary": true,
+    "copies": true,
+    "small_sample": true,
+    "member_metric_boundaries": true
+  },
+  "original_r1": {
+    "model": "deepseek-flash",
+    "status": "incomplete",
+    "validation_code": "KNOWLEDGE_PROGRAM_CONTEXT_MISMATCH",
+    "session": "3a4c0557-e0de-4b0e-a52f-511f2f680675",
+    "checkpoint": {
+      "rows": 9,
+      "writes": 43,
+      "validation_code_rows": 5
+    },
+    "original_sha256": {
+      "3a4c0557-e0de-4b0e-a52f-511f2f680675-202fd628.json": "1d5774b163f867cb4ceb5fcf5019245abed1b1dcd673f2aebe8e166323a975cb",
+      "R1.json": "f8c7c30b1957db55e25b117687d49747624508de5b4803513725420d40227357"
+    }
+  },
+  "policy_module_sha256": "73311c00926d42388d9fc1052342f48d843fd2c38278555bab0130caa6e9f889",
+  "policy_yaml_sha256": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+  "reproduction": {
+    "baseline": [
+      false,
+      "KNOWLEDGE_PROGRAM_CONTEXT_MISMATCH"
+    ],
+    "same_answer_with_actual_catalog_conditions": [
+      true,
+      "GROUNDED"
+    ],
+    "observed_context_keys": [
+      "channel",
+      "identity",
+      "tier"
+    ],
+    "raw_conditions_empty": true,
+    "source_absent_from_projection": true,
+    "archived_files": 2
+  },
+  "targeted": {
+    "checks": {
+      "full_agent_validation": true,
+      "validated_recommendation_retained_in_graph": true,
+      "manager_ui_no_expanded_fields": true,
+      "actual_catalog_minimal_source": true,
+      "known_scalar_and_list_domains": true,
+      "no_whole_source_in_model": true,
+      "explicit_empty_condition_survives": true,
+      "fail_closed_unknown_key": true,
+      "fail_closed_unknown_scalar": true,
+      "fail_closed_unknown_list_member": true,
+      "fail_closed_empty_list": true,
+      "fail_closed_wrong_type": true,
+      "fail_closed_nested_payload": true,
+      "fail_closed_null": true,
+      "missing_stays_missing": true,
+      "conditions_not_released_to_tool_ui": true,
+      "conditions_not_released_to_tool_log": true,
+      "no_generic_source_allowance": true,
+      "w05_rejects_mismatch": true,
+      "r1_mock_residual_zero": true
+    },
+    "passed": 20,
+    "total": 20,
+    "scan": {
+      "files": 3,
+      "files_with_hits": 0,
+      "hits": 0
+    },
+    "status": "completed",
+    "validation_code": "GROUNDED",
+    "ui_recommendation_exposed": false
+  },
+  "row_scope": {
+    "passed": 22,
+    "total": 22
+  },
+  "tasks": {
+    "passed": 10,
+    "total": 10
+  },
+  "matrix": {
+    "rows": 33,
+    "direct_pass": 33,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": [],
+    "agent_pass": 33,
+    "agent_request_residual_rows": []
+  },
+  "example": {
+    "rows": 6,
+    "direct_pass": 6,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": []
+  },
+  "scans": {
+    "matrix": {
+      "files": 66,
+      "files_with_hits": 0,
+      "hits": 0
+    },
+    "scenario": {
+      "files": 131,
+      "files_with_hits": 0,
+      "hits": 0
+    },
+    "session": {
+      "files": 10,
+      "files_with_hits": 0,
+      "hits": 0
+    }
+  },
+  "scenarios": 22,
+  "session_cross_account": "SESSION_IDENTITY_MISMATCH",
+  "cache": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "HQ": true,
+    "STORE": true
+  },
+  "boundary": {
+    "checks": {
+      "nonexistent_store": true,
+      "legal_empty_ui": true,
+      "get_member_nonexistence": true,
+      "member_relations_nonexistence": true,
+      "cross_store_orders": true,
+      "recent_purchase": true,
+      "multi_registration": true,
+      "unattributed_card": true,
+      "binding_and_integrity": true,
+      "pending_customer_review": true
+    },
+    "copies": {
+      "runs": {
+        "files": 58,
+        "hits": 0,
+        "raw_metric_files": 0
+      },
+      "metric-runs": {
+        "files": 97,
+        "hits": 0,
+        "raw_metric_files": 0
+      },
+      "checkpoints": {
+        "rows": 278,
+        "hits": 0
+      },
+      "writes": {
+        "rows": 1512,
+        "hits": 0
+      }
+    },
+    "temp_or_exports": 0,
+    "remaining_matrix_temp_dirs": 0,
+    "integrity": {
+      "binding_files": 19,
+      "backups": 7,
+      "protected_files": 74
+    },
+    "order_counts": {
+      "hq": 31,
+      "authorized": 18
+    },
+    "card_counts": {
+      "hq": 1,
+      "authorized": 0
+    }
+  },
+  "small_sample": [
+    {
+      "rows": 500,
+      "suppressed": 313,
+      "residual": 0
+    },
+    {
+      "rows": 500,
+      "suppressed": 313,
+      "residual": 0
+    }
+  ],
+  "new_real_model_calls": 0,
+  "qualification": "Mock 通过仅说明预设业务路径和本地验证通过。店长逐人建议没有开放。历史 R1 失败保留，尚未重跑标准真实模型，已有提交 ZIP 及 GitHub 准备目录未同步。"
+}

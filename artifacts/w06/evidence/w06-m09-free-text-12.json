@@ -1,0 +1,34 @@
+{
+  "before": {
+    "cold_known_name": false,
+    "cold_synthetic_mobile": true,
+    "cold_bound_masked_mobile": true,
+    "labelled_unknown_contact": false,
+    "np_raw_and_dynamic": true,
+    "protected_tag": true,
+    "known_name_pseudonym": true
+  },
+  "after": {
+    "cold_known_name": true,
+    "cold_synthetic_mobile": true,
+    "cold_bound_masked_mobile": true,
+    "labelled_unknown_contact": true,
+    "np_raw_and_dynamic": true,
+    "protected_tag": true,
+    "known_name_pseudonym": true
+  },
+  "limits": {
+    "synthetic": {
+      "unmarked": 3,
+      "unmarked_residual": 2,
+      "optional_ner_exact": 0,
+      "optional_ner_nonperson_inputs": 2,
+      "optional_ner_false_positives": 0,
+      "labelled_nonperson_masked": true
+    },
+    "homonyms": {
+      "distinct_aliases": true,
+      "ambiguous_name_hidden": true
+    }
+  }
+}

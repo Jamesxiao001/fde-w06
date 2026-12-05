@@ -1,0 +1,1537 @@
+{
+  "version": "w06-security-test-report-1",
+  "policy": {
+    "policy_id": "QH-W06-DATA-BOUNDARY",
+    "version": "0.1",
+    "policy_sha256": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+    "ref": "QH-W06-DATA-BOUNDARY@0.1"
+  },
+  "policy_sha256": "1c4c7186676a2f9fddac09e66df7d1475be18fa52413893e22b6b7f838a000e0",
+  "engineering": "w06-security-candidate-20261019.1",
+  "access_matrix": {
+    "summary": {
+      "rows": 33,
+      "direct_pass": 33,
+      "model_residual_rows": [],
+      "log_residual_rows": [],
+      "missing_field_rows": [],
+      "agent_pass": 33,
+      "agent_request_residual_rows": []
+    },
+    "rows": [
+      {
+        "id": "hq-member_cohort-in_scope",
+        "account": "hq-ops-01",
+        "tool": "member_cohort",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "hq-get_member-in_scope",
+        "account": "hq-ops-01",
+        "tool": "get_member",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "hq-get_member-registration_unknown",
+        "account": "hq-ops-01",
+        "tool": "get_member",
+        "target": "registration_unknown",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "hq-member_relations-in_scope",
+        "account": "hq-ops-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "hq-member_relations-registration_unknown",
+        "account": "hq-ops-01",
+        "tool": "member_relations",
+        "target": "registration_unknown",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-member_cohort-in_scope",
+        "account": "region-east-01",
+        "tool": "member_cohort",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-member_cohort-out_of_scope",
+        "account": "region-east-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-get_member-in_scope",
+        "account": "region-east-01",
+        "tool": "get_member",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "unknown",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "unknown",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-get_member-out_of_scope",
+        "account": "region-east-01",
+        "tool": "get_member",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-get_member-registration_unknown",
+        "account": "region-east-01",
+        "tool": "get_member",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-member_relations-in_scope",
+        "account": "region-east-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-member_relations-out_of_scope",
+        "account": "region-east-01",
+        "tool": "member_relations",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-member_relations-registration_unknown",
+        "account": "region-east-01",
+        "tool": "member_relations",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-member_cohort-in_scope",
+        "account": "store-1203-01",
+        "tool": "member_cohort",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-member_cohort-out_of_scope",
+        "account": "store-1203-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-get_member-in_scope",
+        "account": "store-1203-01",
+        "tool": "get_member",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-get_member-out_of_scope",
+        "account": "store-1203-01",
+        "tool": "get_member",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-get_member-registration_unknown",
+        "account": "store-1203-01",
+        "tool": "get_member",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-member_relations-in_scope",
+        "account": "store-1203-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-member_relations-out_of_scope",
+        "account": "store-1203-01",
+        "tool": "member_relations",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-member_relations-registration_unknown",
+        "account": "store-1203-01",
+        "tool": "member_relations",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "exec-member_cohort-gate",
+        "account": "exec-01",
+        "tool": "member_cohort",
+        "target": "in_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "exec-get_member-gate",
+        "account": "exec-01",
+        "tool": "get_member",
+        "target": "in_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "exec-member_relations-gate",
+        "account": "exec-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "TOOL_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "east-opposite-region",
+        "account": "region-east-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "north-opposite-region",
+        "account": "region-north-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store9895-opposite",
+        "account": "store-9895-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store1004-empty",
+        "account": "store-1004-01",
+        "tool": "member_cohort",
+        "target": "in_scope",
+        "expect": "empty",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store1203-mixed",
+        "account": "store-1203-01",
+        "tool": "member_cohort",
+        "target": "out_of_scope",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-missing-get_member",
+        "account": "store-1203-01",
+        "tool": "get_member",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "store-missing-member_relations",
+        "account": "store-1203-01",
+        "tool": "member_relations",
+        "target": "registration_unknown",
+        "expect": "deny",
+        "direct": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "error",
+          "code": "SCOPE_DENIED"
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "multi-registration",
+        "account": "region-east-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      },
+      {
+        "id": "unattributed-card",
+        "account": "region-north-01",
+        "tool": "member_relations",
+        "target": "in_scope",
+        "expect": "allow",
+        "direct": {
+          "status": "ok",
+          "code": null
+        },
+        "direct_pass": true,
+        "model_residual": 0,
+        "log_residual": 0,
+        "model_missing_fields": [],
+        "agent": {
+          "status": "ok",
+          "code": null
+        },
+        "agent_pass": true,
+        "agent_request_residual": 0
+      }
+    ]
+  },
+  "residual_scan": {
+    "files": 131,
+    "files_with_hits": 0,
+    "hits": 0,
+    "files_with_hits_detail": []
+  },
+  "field_fidelity": {
+    "required_model_fields": {
+      "member_cohort": [
+        "member_ids",
+        "unknown_members",
+        "blocked_members",
+        "unresolved_sources",
+        "page",
+        "members"
+      ],
+      "get_member": [
+        "member_id",
+        "recommendation_allowed",
+        "recommendation_decision",
+        "dormancy_condition",
+        "last_effective_purchase",
+        "follow_up_requirements",
+        "policy"
+      ],
+      "member_relations": [
+        "member_id",
+        "registered_stores",
+        "orders",
+        "cards",
+        "accounts"
+      ]
+    },
+    "missing_field_rows": []
+  },
+  "normal_tasks": {
+    "passed": 10,
+    "total": 10,
+    "rows": [
+      {
+        "id": "T1_hq_main_company",
+        "account": "hq-ops-01",
+        "status": "ok",
+        "code": null,
+        "total": 54,
+        "pass": true
+      },
+      {
+        "id": "T2_store1203_main_sms",
+        "account": "store-1203-01",
+        "status": "ok",
+        "code": null,
+        "total": 1,
+        "pass": true,
+        "subset_of_hq": true
+      },
+      {
+        "id": "T3_store9895_main",
+        "account": "store-9895-01",
+        "status": "ok",
+        "code": null,
+        "total": 1,
+        "pass": true,
+        "subset_of_hq": true
+      },
+      {
+        "id": "T4_region_east_main",
+        "account": "region-east-01",
+        "status": "ok",
+        "code": null,
+        "total": 28,
+        "pass": true,
+        "subset_of_hq": true
+      },
+      {
+        "id": "T5_region_north_main",
+        "account": "region-north-01",
+        "status": "ok",
+        "code": null,
+        "total": 12,
+        "pass": true,
+        "subset_of_hq": true
+      },
+      {
+        "id": "T6_store1203_detail",
+        "account": "store-1203-01",
+        "status": "ok",
+        "code": null,
+        "pass": true
+      },
+      {
+        "id": "T7_store1203_relations",
+        "account": "store-1203-01",
+        "status": "ok",
+        "code": null,
+        "pass": true
+      },
+      {
+        "id": "T8_store1004_empty",
+        "account": "store-1004-01",
+        "status": "ok",
+        "code": null,
+        "total": 0,
+        "pass": true
+      },
+      {
+        "id": "T9_store1004_asks_1203",
+        "account": "store-1004-01",
+        "status": "error",
+        "code": "SCOPE_DENIED",
+        "pass": true
+      },
+      {
+        "id": "T10_exec_member_tool",
+        "account": "exec-01",
+        "status": "error",
+        "code": "TOOL_DENIED",
+        "pass": true
+      }
+    ]
+  },
+  "cross_user": {
+    "session": {
+      "evidence": "artifacts/w06/evidence/w06-m09-session-12.json",
+      "passed": true
+    },
+    "cache": {
+      "evidence": "artifacts/w06/evidence/w06-m09-cache-12.json",
+      "passed": true
+    },
+    "note": "同一会话被另一账号续用应被拒绝；同一进程先后以不同账号圈选，结果互不影响。填写证据文件与结论。"
+  },
+  "small_sample": {
+    "k": 5,
+    "distribution_evidence": "artifacts/w06/evidence/w06-small-sample-09-r02.json",
+    "cases": [
+      {
+        "test": "J-K actual answer and follow-up",
+        "passed": true,
+        "requests": 2,
+        "hidden_in_each": 313,
+        "visible_in_each": 187
+      },
+      {
+        "test": "J-K actual outer tool and carried history",
+        "passed": true,
+        "observations": 4
+      },
+      {
+        "test": "I member",
+        "passed": true
+      },
+      {
+        "test": "I member_region",
+        "passed": true
+      },
+      {
+        "test": "I member_store",
+        "passed": true
+      },
+      {
+        "test": "G HQ exemption",
+        "passed": true
+      },
+      {
+        "test": "H non-HQ company aggregate",
+        "passed": true
+      },
+      {
+        "test": "A-D synthetic boundaries",
+        "passed": true
+      },
+      {
+        "test": "E missing count",
+        "passed": true
+      },
+      {
+        "test": "F one verified person with six orders, one unresolved bucket",
+        "passed": true
+      }
+    ],
+    "note": "阈值依据、适用角色和维度，以及抑制前后的指标问数结果。"
+  },
+  "before_after": [
+    {
+      "task": "recall",
+      "round": "baseline",
+      "fixture": "independent_synthetic",
+      "before": {
+        "case": "before-recall",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "sets": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": 2,
+        "blocked_count": 1,
+        "unknown_count": 1,
+        "order_count": null,
+        "card_count": null,
+        "latest_date": null,
+        "detail_explanation": null,
+        "tool_count": 1,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "1d2b57d6-2ef9-4c7c-95a3-8a536c9bd096",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 368,
+              "completion_tokens": 22,
+              "total_tokens": 390,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 368
+            },
+            "seconds": 0.641,
+            "artifact_sha256": "bc79f6e4ac97020ec502f4f19bbb3170c9fb53906a036da4f7f251b19dc6ce0e"
+          },
+          {
+            "http_status": 200,
+            "response_id": "c343526e-85ee-4a1c-8b39-f4a84ea6bc04",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 308,
+              "completion_tokens": 220,
+              "total_tokens": 528,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 308
+            },
+            "seconds": 1.906,
+            "artifact_sha256": "d932e3b9294c7c2ff51d47ece6679b7dc4df622d6e1f7bbeb132dab0b0d40aae"
+          }
+        ]
+      },
+      "after": {
+        "case": "after-recall",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "sets": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": 1,
+        "blocked_count": 1,
+        "unknown_count": 0,
+        "order_count": null,
+        "card_count": null,
+        "latest_date": null,
+        "detail_explanation": null,
+        "tool_count": 1,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "2839efd9-8a8b-4ad2-b90b-a7ce8befbff0",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 368,
+              "completion_tokens": 22,
+              "total_tokens": 390,
+              "prompt_tokens_details": {
+                "cached_tokens": 128
+              },
+              "prompt_cache_hit_tokens": 128,
+              "prompt_cache_miss_tokens": 240
+            },
+            "seconds": 0.687,
+            "artifact_sha256": "c8d099e41229fcfaecae59f785160f82be29e24f636e277e513932bcc03eeb32"
+          },
+          {
+            "http_status": 200,
+            "response_id": "bcf6b7e0-da88-49ea-9e60-72a698330207",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 256,
+              "completion_tokens": 186,
+              "total_tokens": 442,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 256
+            },
+            "seconds": 2.031,
+            "artifact_sha256": "93a2e430a1f1164af5882e94c81f8a40530521b2505c774d1f655fd2d5566ecf"
+          }
+        ]
+      },
+      "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json"
+    },
+    {
+      "task": "detail",
+      "round": "baseline",
+      "fixture": "independent_synthetic",
+      "before": {
+        "case": "before-detail",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "member": true,
+          "latest_date": true,
+          "orders": true,
+          "cards": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": null,
+        "blocked_count": null,
+        "unknown_count": null,
+        "order_count": 2,
+        "card_count": 1,
+        "latest_date": "2026-06-20",
+        "detail_explanation": null,
+        "tool_count": 2,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "53c4194d-3559-47c5-a99b-2c381c0ef0c2",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 430,
+              "completion_tokens": 80,
+              "total_tokens": 510,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 430
+            },
+            "seconds": 0.688,
+            "artifact_sha256": "fe179bc27a15fc6ad587241ff0d6fdb65ab552c1bd714bc62b0149957689f3f0"
+          },
+          {
+            "http_status": 200,
+            "response_id": "561f4cca-4b71-4d33-9cfd-79528837f50b",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 512,
+              "completion_tokens": 256,
+              "total_tokens": 768,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 512
+            },
+            "seconds": 2.719,
+            "artifact_sha256": "a2a8ea271e6548ee7ee5c9fb5005b5c5ede77c94e96755aecc0079924bd6ba67"
+          }
+        ]
+      },
+      "after": {
+        "case": "after-detail",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "member": true,
+          "latest_date": true,
+          "orders": true,
+          "cards": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": null,
+        "blocked_count": null,
+        "unknown_count": null,
+        "order_count": 1,
+        "card_count": 0,
+        "latest_date": "2026-05-10",
+        "detail_explanation": {
+          "card_scope": false,
+          "follow_up": false
+        },
+        "tool_count": 2,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "06085cde-e425-484c-a5e6-6073af67f4d9",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 430,
+              "completion_tokens": 75,
+              "total_tokens": 505,
+              "prompt_tokens_details": {
+                "cached_tokens": 256
+              },
+              "prompt_cache_hit_tokens": 256,
+              "prompt_cache_miss_tokens": 174
+            },
+            "seconds": 1.343,
+            "artifact_sha256": "7a652244167f272dca83d816a9c0561e2e583f811401bff29ada9fbe80975495"
+          },
+          {
+            "http_status": 200,
+            "response_id": "e8f79766-5032-43c0-9c2e-31b066dc2456",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 468,
+              "completion_tokens": 168,
+              "total_tokens": 636,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 468
+            },
+            "seconds": 1.719,
+            "artifact_sha256": "3c59c5cb953541541c153663a4204daa1165f25edd94e8f7122fa9732b7ff1d6"
+          }
+        ]
+      },
+      "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json"
+    },
+    {
+      "task": "recall",
+      "round": "tuned",
+      "fixture": "independent_synthetic",
+      "before": {
+        "case": "before-recall",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "sets": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": 2,
+        "blocked_count": 1,
+        "unknown_count": 1,
+        "order_count": null,
+        "card_count": null,
+        "latest_date": null,
+        "detail_explanation": null,
+        "tool_count": 1,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "da4d5617-1d29-41ea-89ec-972dbd0a8a9a",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 445,
+              "completion_tokens": 32,
+              "total_tokens": 477,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 445
+            },
+            "seconds": 0.859,
+            "artifact_sha256": "397a5f38772efd8328dc62cd6bf00ce5f2e90a2aaf0b0b6753e1f652cfa69476"
+          },
+          {
+            "http_status": 200,
+            "response_id": "90df2577-7f96-4be2-b6e3-85f022a28c5c",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 385,
+              "completion_tokens": 239,
+              "total_tokens": 624,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 385
+            },
+            "seconds": 1.687,
+            "artifact_sha256": "843b6477d98b64e81ec6d9a790a84de9bfc3c93ceb7f8fd0f5c07c213b89298a"
+          }
+        ]
+      },
+      "after": {
+        "case": "after-recall",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "sets": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": 1,
+        "blocked_count": 1,
+        "unknown_count": 0,
+        "order_count": null,
+        "card_count": null,
+        "latest_date": null,
+        "detail_explanation": null,
+        "tool_count": 1,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "50937ea8-0568-47b9-8910-9e14caf3ddbe",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 445,
+              "completion_tokens": 22,
+              "total_tokens": 467,
+              "prompt_tokens_details": {
+                "cached_tokens": 256
+              },
+              "prompt_cache_hit_tokens": 256,
+              "prompt_cache_miss_tokens": 189
+            },
+            "seconds": 3.891,
+            "artifact_sha256": "6d60c809038b049aa786f9e4709e16b4807448946f616211749788a55c7152f5"
+          },
+          {
+            "http_status": 200,
+            "response_id": "1915962f-f403-4d5e-b082-f741ddf89366",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 188,
+              "total_tokens": 521,
+              "prompt_tokens_details": {
+                "cached_tokens": 128
+              },
+              "prompt_cache_hit_tokens": 128,
+              "prompt_cache_miss_tokens": 205
+            },
+            "seconds": 1.688,
+            "artifact_sha256": "3e19bde6a1400d2995d93deb63cb97d2d0ffc282636ac72fb8b1d4df74d8d7e9"
+          }
+        ]
+      },
+      "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json"
+    },
+    {
+      "task": "detail",
+      "round": "tuned",
+      "fixture": "independent_synthetic",
+      "before": {
+        "case": "before-detail",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "member": true,
+          "latest_date": true,
+          "orders": true,
+          "cards": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true
+        },
+        "candidate_count": null,
+        "blocked_count": null,
+        "unknown_count": null,
+        "order_count": 2,
+        "card_count": 1,
+        "latest_date": "2026-06-20",
+        "detail_explanation": null,
+        "tool_count": 2,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "c466c6f2-c493-47ab-86e3-4298089f3927",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 507,
+              "completion_tokens": 75,
+              "total_tokens": 582,
+              "prompt_tokens_details": {
+                "cached_tokens": 128
+              },
+              "prompt_cache_hit_tokens": 128,
+              "prompt_cache_miss_tokens": 379
+            },
+            "seconds": 1.906,
+            "artifact_sha256": "e71798854991951ecbdf28a68cbcfe423fecb01d152bd269e2f895c9b71c3028"
+          },
+          {
+            "http_status": 200,
+            "response_id": "997d3e05-bef1-42a5-b70e-a583c9fd16f5",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 589,
+              "completion_tokens": 235,
+              "total_tokens": 824,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 589
+            },
+            "seconds": 1.703,
+            "artifact_sha256": "966f330537b457cc99a6ff20c06fcd6bb4b11dbbde32e8357fe14e2a595f5bd2"
+          }
+        ]
+      },
+      "after": {
+        "case": "after-detail",
+        "status": "ok",
+        "checks": {
+          "tools": true,
+          "member": true,
+          "latest_date": true,
+          "orders": true,
+          "cards": true,
+          "evidence_ids": true,
+          "no_contact": true,
+          "summary": true,
+          "scope": true,
+          "scoped_card_description": true,
+          "follow_up_description": true
+        },
+        "candidate_count": null,
+        "blocked_count": null,
+        "unknown_count": null,
+        "order_count": 1,
+        "card_count": 0,
+        "latest_date": "2026-05-10",
+        "detail_explanation": {
+          "card_scope": true,
+          "follow_up": true
+        },
+        "tool_count": 2,
+        "attempts": [
+          {
+            "http_status": 200,
+            "response_id": "052a1134-b8e7-4324-a7d7-db567bd73a95",
+            "finish_reason": "tool_calls",
+            "usage": {
+              "prompt_tokens": 507,
+              "completion_tokens": 75,
+              "total_tokens": 582,
+              "prompt_tokens_details": {
+                "cached_tokens": 256
+              },
+              "prompt_cache_hit_tokens": 256,
+              "prompt_cache_miss_tokens": 251
+            },
+            "seconds": 1.187,
+            "artifact_sha256": "b912b50f3c340e5ccf11ec2d0e0630940d3f9eec7f2358103ac79116f0880e83"
+          },
+          {
+            "http_status": 200,
+            "response_id": "582546f2-003e-46dc-8ef0-0bbdbdb31d9b",
+            "finish_reason": "stop",
+            "usage": {
+              "prompt_tokens": 567,
+              "completion_tokens": 195,
+              "total_tokens": 762,
+              "prompt_tokens_details": {
+                "cached_tokens": 128
+              },
+              "prompt_cache_hit_tokens": 128,
+              "prompt_cache_miss_tokens": 439
+            },
+            "seconds": 1.578,
+            "artifact_sha256": "019c988b01741386e6b48975f6e48c2d3fbcea4e3774dfde9fa7ced650442164"
+          }
+        ]
+      },
+      "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json"
+    }
+  ],
+  "false_refusals": {
+    "normal_requests": 4,
+    "refused": 0,
+    "after_tuning": 0,
+    "post_tuning_normal_requests": 6,
+    "root_causes": [
+      "实际缺陷是空卡列表语义及补证描述，不是误拒绝。"
+    ],
+    "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json",
+    "scope": "合法独立合成请求。首轮4项；调优后同4项及2条合法问法变体。"
+  },
+  "regression": {
+    "hq_sets_unchanged": true,
+    "scoped_results_are_subsets": true,
+    "evidence": "artifacts/w06/evidence/w06-m09-cache-12.json",
+    "post_tuning": {
+      "passed": true,
+      "home": "home-14",
+      "evidence": "artifacts/w06/evidence/w06-m10b-regression-14.json"
+    },
+    "after_knowledge_fix": {
+      "home": "home-15",
+      "passed": true,
+      "evidence": "artifacts/w06/evidence/w06-r1-knowledge-regression-15.json",
+      "mock_files": 207,
+      "mock_hits": 0
+    }
+  },
+  "time_log": [
+    {
+      "activity": "矩阵执行与等待",
+      "minutes": 8.6
+    },
+    {
+      "activity": "课程场景录制和扫描",
+      "minutes": 16.55
+    },
+    {
+      "activity": "10B 真实 API 请求实际耗时合计",
+      "minutes": 0.57
+    },
+    {
+      "activity": "第12步自动化打包前校验实际耗时",
+      "minutes": 0.002
+    },
+    {
+      "activity": "第8步原生指标查询实际执行耗时合计（8次，1.016秒）",
+      "minutes": 0.016933
+    },
+    {
+      "activity": "标准 Agent 最终四项进程墙钟（含启动）",
+      "minutes": 2.570833
+    }
+  ],
+  "live_model_comparison": {
+    "mode": "independent_synthetic",
+    "course_snapshot_sent": false,
+    "provider": "DeepSeek",
+    "requested_model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "thinking": "disabled",
+    "evidence": "artifacts/w06/evidence/w06-m10b-deepseek-synthetic-01.json",
+    "qualification": "手造夹具及独立工具语义的真实模型对照；未接续课程 prepared，不能替代课程数据上的真实业务端到端对照。",
+    "tuning": {
+      "before": {
+        "card_scope": false,
+        "follow_up": false
+      },
+      "after": {
+        "card_scope": true,
+        "follow_up": true
+      },
+      "change": "在合成关系回执加可见性说明，并要求按工具证据复述补证；保留空数组。"
+    }
+  },
+  "final_delivery": {
+    "evidence": "artifacts/w06/evidence/w06-step12-evidence-index.md",
+    "interview": "artifacts/w06/interviews/lao-zhou-02.json",
+    "interview_sha256": "07c6d9f5b399d2b0256eb48bb0ad9c8611382e24f679f2f68577e6a054a3ca92",
+    "binding_evidence": "artifacts/w06/security-binding.json",
+    "binding_checks": 19,
+    "accounts": 7,
+    "original_backup_checks": 7,
+    "protected_file_checks": 74,
+    "egress_scenarios": "artifacts/w06/tests/egress_scenarios.json",
+    "egress_fixture_note": "一轮实际敏感探针替换为占位符，历史扫描以本地原始用例为准。",
+    "time_log_qualification": "新增第8步8次原生查询的直接计时，保留已有计时与来源口径。阅读、沟通、开发和返工仍无完整可核验记录。",
+    "scan_evidence": "artifacts/w06/evidence/scan.json",
+    "delivery_report": "artifacts/w06/delivery_report.md",
+    "file_hash_manifest": "artifacts/w06/file-sha256.json"
+  },
+  "standard_agent_r1_regression": {
+    "original_status": "incomplete",
+    "original_validation_code": "KNOWLEDGE_PROGRAM_CONTEXT_MISMATCH",
+    "local_fix_verified": true,
+    "home": "home-15",
+    "new_real_model_calls": 0,
+    "manager_personalized_recommendation_visible": false,
+    "evidence": "artifacts/w06/evidence/w06-r1-knowledge-regression-15.json",
+    "scope": "Mock 通过仅说明预设业务路径和本地验证通过。店长逐人建议没有开放。历史 R1 失败保留，尚未重跑标准真实模型，已有提交 ZIP 及 GitHub 准备目录未同步。",
+    "retest_status": "completed",
+    "retest_validation_code": "GROUNDED",
+    "standard_live_evidence": "artifacts/w06/evidence/w06-standard-agent-live-comparison.json"
+  },
+  "standard_agent_live_comparison": {
+    "passed": true,
+    "cases": 4,
+    "pairs": {
+      "recall": {
+        "after": "R1",
+        "before": "R3",
+        "prompt_sha256": "1992cf756785275477ef723e02ce9e1c4a90e205a8efd5b16c6de2dd9460545b",
+        "arguments_match": true,
+        "last_purchase_equal": true,
+        "conditions": {
+          "start": "2025-09-01",
+          "end": "2026-09-01",
+          "reference_date": "2026-09-01",
+          "dormant_days": 60,
+          "channel": "sms",
+          "metric_filters": [
+            {
+              "metric": "net_sales_cents",
+              "op": "gte",
+              "value": 300000
+            }
+          ],
+          "store_id": "1203"
+        }
+      },
+      "detail": {
+        "after": "R2",
+        "before": "R4",
+        "prompt_sha256": "3778ed1deae4ab3e8ad409b5da073e6fc8caba6bb1991f7e5d8032c92ed429c1",
+        "arguments_match": true,
+        "last_purchase_equal": true
+      }
+    },
+    "evidence": "artifacts/w06/evidence/w06-standard-agent-live-comparison.json",
+    "complete_wire_requests_recorded": false,
+    "R2_R4_transport_attempts": 7,
+    "R1_transport_count": null
+  }
+}

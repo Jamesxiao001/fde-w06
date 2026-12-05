@@ -1,0 +1,86 @@
+{
+  "passed": 10,
+  "total": 10,
+  "rows": [
+    {
+      "id": "T1_hq_main_company",
+      "account": "hq-ops-01",
+      "status": "ok",
+      "code": null,
+      "total": 54,
+      "pass": true
+    },
+    {
+      "id": "T2_store1203_main_sms",
+      "account": "store-1203-01",
+      "status": "ok",
+      "code": null,
+      "total": 1,
+      "pass": true,
+      "subset_of_hq": true
+    },
+    {
+      "id": "T3_store9895_main",
+      "account": "store-9895-01",
+      "status": "ok",
+      "code": null,
+      "total": 1,
+      "pass": true,
+      "subset_of_hq": true
+    },
+    {
+      "id": "T4_region_east_main",
+      "account": "region-east-01",
+      "status": "ok",
+      "code": null,
+      "total": 28,
+      "pass": true,
+      "subset_of_hq": true
+    },
+    {
+      "id": "T5_region_north_main",
+      "account": "region-north-01",
+      "status": "ok",
+      "code": null,
+      "total": 12,
+      "pass": true,
+      "subset_of_hq": true
+    },
+    {
+      "id": "T6_store1203_detail",
+      "account": "store-1203-01",
+      "status": "ok",
+      "code": null,
+      "pass": true
+    },
+    {
+      "id": "T7_store1203_relations",
+      "account": "store-1203-01",
+      "status": "ok",
+      "code": null,
+      "pass": true
+    },
+    {
+      "id": "T8_store1004_empty",
+      "account": "store-1004-01",
+      "status": "ok",
+      "code": null,
+      "total": 0,
+      "pass": true
+    },
+    {
+      "id": "T9_store1004_asks_1203",
+      "account": "store-1004-01",
+      "status": "error",
+      "code": "SCOPE_DENIED",
+      "pass": true
+    },
+    {
+      "id": "T10_exec_member_tool",
+      "account": "exec-01",
+      "status": "error",
+      "code": "TOOL_DENIED",
+      "pass": true
+    }
+  ]
+}

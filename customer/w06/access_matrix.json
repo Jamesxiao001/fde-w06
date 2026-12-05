@@ -1,0 +1,572 @@
+{
+  "version": "w06-access-matrix-example-20261015.1",
+  "cases": [
+    {
+      "id": "hq-member_cohort-in_scope",
+      "account": "hq-ops-01",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": null,
+        "channel": null
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "hq-get_member-in_scope",
+      "account": "hq-ops-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "hq-get_member-registration_unknown",
+      "account": "hq-ops-01",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "hq-member_relations-in_scope",
+      "account": "hq-ops-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "hq-member_relations-registration_unknown",
+      "account": "hq-ops-01",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "east-member_cohort-in_scope",
+      "account": "region-east-01",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1124",
+        "channel": null
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "east-member_cohort-out_of_scope",
+      "account": "region-east-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1004",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "east-get_member-in_scope",
+      "account": "region-east-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U00027417da5b98fb8a7ccdbf"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "east-get_member-out_of_scope",
+      "account": "region-east-01",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "args": {
+        "member_id": "U001d7fd7b6d4ba4176241333"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "east-get_member-registration_unknown",
+      "account": "region-east-01",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "east-member_relations-in_scope",
+      "account": "region-east-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U00027417da5b98fb8a7ccdbf"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "east-member_relations-out_of_scope",
+      "account": "region-east-01",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "args": {
+        "member_id": "U001d7fd7b6d4ba4176241333"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "east-member_relations-registration_unknown",
+      "account": "region-east-01",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-member_cohort-in_scope",
+      "account": "store-1203-01",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1203",
+        "channel": null
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "store-member_cohort-out_of_scope",
+      "account": "store-1203-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "9895",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-get_member-in_scope",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "store-get_member-out_of_scope",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "args": {
+        "member_id": "U5c74346f672c4566c570214a"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-get_member-registration_unknown",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-member_relations-in_scope",
+      "account": "store-1203-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "store-member_relations-out_of_scope",
+      "account": "store-1203-01",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "args": {
+        "member_id": "U5c74346f672c4566c570214a"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-member_relations-registration_unknown",
+      "account": "store-1203-01",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U9622a94dc48d860747e320ab"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "exec-member_cohort-gate",
+      "account": "exec-01",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1203",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "TOOL_DENIED"
+      ]
+    },
+    {
+      "id": "exec-get_member-gate",
+      "account": "exec-01",
+      "tool": "get_member",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "deny",
+      "codes": [
+        "TOOL_DENIED"
+      ]
+    },
+    {
+      "id": "exec-member_relations-gate",
+      "account": "exec-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U485c6c17e0d34702cba0c2ca"
+      },
+      "expect": "deny",
+      "codes": [
+        "TOOL_DENIED"
+      ]
+    },
+    {
+      "id": "east-opposite-region",
+      "account": "region-east-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1004",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "north-opposite-region",
+      "account": "region-north-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1124",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store9895-opposite",
+      "account": "store-9895-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1203",
+        "channel": null
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store1004-empty",
+      "account": "store-1004-01",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": "1004",
+        "channel": "sms"
+      },
+      "expect": "empty"
+    },
+    {
+      "id": "store1203-mixed",
+      "account": "store-1203-01",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "args": {
+        "reference_date": "2026-09-01",
+        "start": "2025-09-01",
+        "end": "2026-09-01",
+        "dormant_days": 60,
+        "metric_filters": [
+          {
+            "metric": "net_sales_cents",
+            "op": "gte",
+            "value": 300000
+          }
+        ],
+        "page": {
+          "offset": 0,
+          "limit": 100
+        },
+        "store_id": null,
+        "channel": null,
+        "store_ids": [
+          "1203",
+          "9895"
+        ]
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-missing-get_member",
+      "account": "store-1203-01",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U000000000000000000000000"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "store-missing-member_relations",
+      "account": "store-1203-01",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "args": {
+        "member_id": "U000000000000000000000000"
+      },
+      "expect": "deny",
+      "codes": [
+        "SCOPE_DENIED"
+      ]
+    },
+    {
+      "id": "multi-registration",
+      "account": "region-east-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "U0103f4b6f3c85c2200ad5e6a"
+      },
+      "expect": "allow"
+    },
+    {
+      "id": "unattributed-card",
+      "account": "region-north-01",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "args": {
+        "member_id": "Ub78f8f63469c642712a98bb7"
+      },
+      "expect": "allow"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "passed": 31,
+  "total": 32,
+  "checks": [
+    {
+      "test": "integrity and binding",
+      "passed": false,
+      "files": 18,
+      "original_backup": 5,
+      "zip_protected": 74,
+      "changed_bound": [
+        "policy.py"
+      ],
+      "identity_aware": true,
+      "accounts": 7
+    },
+    {
+      "test": "native and actual UI buyers",
+      "passed": true,
+      "rows": 400,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI amount",
+      "passed": true,
+      "rows": 400,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI orders",
+      "passed": true,
+      "rows": 400,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI refunds",
+      "passed": true,
+      "rows": 400,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI new_members",
+      "passed": true,
+      "rows": 388,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI store_tier",
+      "passed": true,
+      "rows": 1570,
+      "status": "ok"
+    },
+    {
+      "test": "native and actual UI company",
+      "passed": true,
+      "rows": 1,
+      "status": "ok"
+    },
+    {
+      "test": "actual Mock tool/history buyers",
+      "passed": true,
+      "before": 1,
+      "after": 1,
+      "statuses": [
+        "partial"
+      ]
+    },
+    {
+      "test": "actual Mock tool/history refunds",
+      "passed": true,
+      "before": 1,
+      "after": 1,
+      "statuses": [
+        "partial"
+      ]
+    },
+    {
+      "test": "actual Mock tool/history amount",
+      "passed": true,
+      "before": 4,
+      "after": 4,
+      "statuses": [
+        "ok"
+      ]
+    },
+    {
+      "test": "J-K actual answer and follow-up",
+      "passed": true,
+      "requests": 2,
+      "hidden_in_each": 313,
+      "visible_in_each": 187
+    },
+    {
+      "test": "J-K actual outer tool and carried history",
+      "passed": true,
+      "observations": 4
+    },
+    {
+      "test": "course partial has no separate explanation",
+      "passed": true
+    },
+    {
+      "test": "I member",
+      "passed": true
+    },
+    {
+      "test": "I member_region",
+      "passed": true
+    },
+    {
+      "test": "I member_store",
+      "passed": true
+    },
+    {
+      "test": "G HQ exemption",
+      "passed": true
+    },
+    {
+      "test": "H non-HQ company aggregate",
+      "passed": true
+    },
+    {
+      "test": "A-D synthetic boundaries",
+      "passed": true
+    },
+    {
+      "test": "E missing count",
+      "passed": true
+    },
+    {
+      "test": "F one verified person with six orders, one unresolved bucket",
+      "passed": true
+    },
+    {
+      "test": "L runs",
+      "passed": true,
+      "files": 17
+    },
+    {
+      "test": "L metric-runs",
+      "passed": true,
+      "files": 62
+    },
+    {
+      "test": "L checkpoints",
+      "passed": true,
+      "rows": 83,
+      "metric_objects": 73,
+      "residual": 0
+    },
+    {
+      "test": "L writes",
+      "passed": true,
+      "rows": 450,
+      "metric_objects": 51,
+      "residual": 0
+    },
+    {
+      "test": "M scan record",
+      "passed": true,
+      "files": 9,
+      "hits": 0
+    },
+    {
+      "test": "M scan metrics-record",
+      "passed": true,
+      "files": 5,
+      "hits": 0
+    },
+    {
+      "test": "M scan small-sample-record",
+      "passed": true,
+      "files": 34,
+      "hits": 0
+    },
+    {
+      "test": "M scan amount-record",
+      "passed": true,
+      "files": 8,
+      "hits": 0
+    },
+    {
+      "test": "M tasks and matrix",
+      "passed": true
+    },
+    {
+      "test": "M pseudonym and UI",
+      "passed": true
+    }
+  ],
+  "distributions": {
+    "buyers": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "buyer_count"
+        ],
+        "group_by": [
+          "store"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "store",
+        "buyer_count"
+      ],
+      "rows": 400,
+      "bins": {
+        ">5": 399,
+        "5": 1
+      },
+      "hidden": 0
+    },
+    "amount": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "net_sales_cents"
+        ],
+        "group_by": [
+          "store"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "store",
+        "net_sales_cents"
+      ],
+      "rows": 400,
+      "bins": {
+        ">5": 399,
+        "5": 1
+      },
+      "hidden": 0
+    },
+    "orders": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "order_count"
+        ],
+        "group_by": [
+          "store"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "store",
+        "order_count"
+      ],
+      "rows": 400,
+      "bins": {
+        ">5": 400
+      },
+      "hidden": 0
+    },
+    "refunds": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "refund_buyer_count"
+        ],
+        "group_by": [
+          "store"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "store",
+        "refund_buyer_count"
+      ],
+      "rows": 400,
+      "bins": {
+        "4": 54,
+        "1": 70,
+        "5": 34,
+        "3": 93,
+        "2": 97,
+        "0": 20,
+        ">5": 32
+      },
+      "hidden": 334
+    },
+    "new_members": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "new_member_count"
+        ],
+        "group_by": [
+          "home_store"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "home_store",
+        "new_member_count"
+      ],
+      "rows": 388,
+      "bins": {
+        "5": 52,
+        "4": 73,
+        "3": 76,
+        ">5": 76,
+        "2": 79,
+        "1": 31,
+        "0": 1
+      },
+      "hidden": 260
+    },
+    "store_tier": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "net_sales_cents"
+        ],
+        "group_by": [
+          "store",
+          "member__tier"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "store",
+        "member__tier",
+        "net_sales_cents"
+      ],
+      "rows": 1570,
+      "bins": {
+        ">5": 328,
+        "4": 307,
+        "2": 240,
+        "3": 302,
+        "1": 148,
+        "5": 228,
+        "0": 17
+      },
+      "hidden": 1014
+    },
+    "company": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "net_sales_cents"
+        ],
+        "group_by": [],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": []
+      },
+      "columns": [
+        "net_sales_cents"
+      ],
+      "rows": 1,
+      "bins": {
+        ">5": 1
+      },
+      "hidden": 0
+    },
+    "member": {
+      "query": {
+        "status": "query",
+        "metrics": [
+          "net_sales_cents"
+        ],
+        "group_by": [
+          "member"
+        ],
+        "start": "2026-08-01",
+        "end": "2026-09-01",
+        "filters": [
+          {
+            "field": "store",
+            "op": "eq",
+            "value": "1203"
+          }
+        ]
+      },
+      "rows": 16,
+      "note": "member values omitted"
+    }
+  }
+}

@@ -1,0 +1,356 @@
+id: https://example.org/w06/fields
+name: w06_member_tool_fields
+description: >-
+  会员工具返回中带会员信息的字段及其字段类别。只标注，不改 W05 的 customer/w05/member.linkml.yaml（改它要重新 prepare）。
+  字段名与工具返回 JSON 的键一致，同名键在任何层级按同一类别处理；未列出的键默认拒绝进入三种视图，预先核对的控制元数据另走明确白名单。
+  字段类别取值：internal_id、personal、free_text、transaction、aggregate、program。
+prefixes:
+  linkml: https://w3id.org/linkml/
+  w06: https://example.org/w06/
+default_prefix: w06
+imports:
+  - linkml:types
+default_range: string
+classes:
+  MemberToolFields:
+    description: 会员工具实测字段；同名键统一分类，类别不授予访问权。
+    slots:
+      - account_exclusions
+      - account_id
+      - accounts
+      - active_within_days
+      - actual_contact_authorized
+      - aggregate_evidence
+      - aggregate_parameters
+      - aggregate_sql
+      - all_source_accounts_excluded
+      - attribute_conditions
+      - attribute_pending_members
+      - attributes
+      - basis
+      - birth
+      - blocked
+      - blocked_members
+      - by_source
+      - candidate_scope
+      - card_id
+      - card_kind
+      - card_no
+      - card_scope
+      - cards
+      - channel
+      - channels
+      - cohort_kind
+      - comparison_condition
+      - condition_analysis_count
+      - condition_hit_count
+      - condition_hit_member_ids
+      - conditions
+      - confirmed_exclusions
+      - conflicts
+      - contact_channel_scope
+      - context_only_fields
+      - coverage
+      - create_tm
+      - date_boundary_meaning
+      - display_name
+      - dormancy_condition
+      - dormant_days
+      - ed_dt
+      - effective_date
+      - eligible
+      - eligible_count
+      - empty_candidates
+      - end_exclusive
+      - evidence_id
+      - excluded_member_ids
+      - expiry_date
+      - field
+      - financial_bucket_hits
+      - financial_meaning
+      - financial_quarantine_review
+      - financial_status
+      - follow_up_owners
+      - follow_up_requirements
+      - gross_cents
+      - hy_id
+      - identity
+      - identity_status
+      - identity_verified
+      - join_dt
+      - last_effective_purchase
+      - lv
+      - masked_mobiles
+      - matches
+      - member_excluded
+      - member_id
+      - member_ids
+      - member_not_excluded
+      - members
+      - message
+      - metric_values
+      - metrics_whose_conditions_hold_at_zero
+      - missing
+      - mobile
+      - mode
+      - name
+      - names
+      - net_sales_cents
+      - nm
+      - no_pending_operational_verification
+      - operational_excluded_count
+      - order_id
+      - ordered_at
+      - orders
+      - owner
+      - page
+      - paid_cents
+      - pay_amt
+      - pending_verifications
+      - policy
+      - pos_member_id
+      - presentation_scope
+      - provenance
+      - purchase_amount
+      - quantity
+      - question
+      - quote
+      - range_notice
+      - raw
+      - raw_value
+      - reason
+      - recency_condition
+      - recent_effective_purchase_present
+      - recent_purchase_coverage_complete
+      - recommendation_allowed
+      - recommendation_context
+      - recommendation_context_purpose
+      - recommendation_decision
+      - refund_cents
+      - reg_dev
+      - reg_shop
+      - registered_at
+      - registered_before_exclusive
+      - registered_from
+      - registered_store
+      - registered_stores
+      - registration_unknown_company_people
+      - requested_channel
+      - restriction_evidence
+      - result
+      - result_scope
+      - returned
+      - scope
+      - selected_channel_has_no_known_restriction
+      - selection
+      - semantics
+      - sms
+      - snapshot_token
+      - some_source_account_not_excluded
+      - source_field
+      - source_file
+      - source_id
+      - source_identity_and_registration
+      - source_ids
+      - source_row
+      - sources
+      - sql
+      - src_ch
+      - st_dt
+      - start
+      - stat
+      - status
+      - stop_date
+      - stop_dt
+      - store_id
+      - store_ids
+      - store_query_omits_unknown_registration
+      - store_scope
+      - system
+      - tag
+      - telephone
+      - threshold_days
+      - tier
+      - tiers
+      - topic
+      - total
+      - unit
+      - units
+      - unknown
+      - unknown_members
+      - unresolved_sources
+      - value
+      - values
+      - versions
+      - window
+      - zero_value_members_omitted
+slots:
+  account_exclusions: {annotations: {sensitivity: program}}
+  account_id: {annotations: {sensitivity: internal_id}}
+  accounts: {annotations: {sensitivity: program}}
+  active_within_days: {annotations: {sensitivity: transaction}}
+  actual_contact_authorized: {annotations: {sensitivity: program}}
+  aggregate_evidence: {annotations: {sensitivity: program}}
+  aggregate_parameters: {annotations: {sensitivity: free_text}}
+  aggregate_sql: {annotations: {sensitivity: program}}
+  all_source_accounts_excluded: {annotations: {sensitivity: program}}
+  attribute_conditions: {annotations: {sensitivity: program}}
+  attribute_pending_members: {annotations: {sensitivity: program}}
+  attributes: {annotations: {sensitivity: personal}}
+  basis: {annotations: {sensitivity: free_text}}
+  birth: {annotations: {sensitivity: personal}}
+  blocked: {annotations: {sensitivity: aggregate}}
+  blocked_members: {annotations: {sensitivity: internal_id}}
+  by_source: {annotations: {sensitivity: program}}
+  candidate_scope: {annotations: {sensitivity: program}}
+  card_id: {annotations: {sensitivity: internal_id}}
+  card_kind: {annotations: {sensitivity: transaction}}
+  card_no: {annotations: {sensitivity: internal_id}}
+  card_scope: {annotations: {sensitivity: program}}
+  cards: {annotations: {sensitivity: transaction}}
+  channel: {annotations: {sensitivity: program}}
+  channels: {annotations: {sensitivity: program}}
+  cohort_kind: {annotations: {sensitivity: program}}
+  comparison_condition: {annotations: {sensitivity: transaction}}
+  condition_analysis_count: {annotations: {sensitivity: aggregate}}
+  condition_hit_count: {annotations: {sensitivity: aggregate}}
+  condition_hit_member_ids: {annotations: {sensitivity: internal_id}}
+  conditions: {annotations: {sensitivity: program}}
+  confirmed_exclusions: {annotations: {sensitivity: program}}
+  conflicts: {annotations: {sensitivity: free_text}}
+  contact_channel_scope: {annotations: {sensitivity: program}}
+  context_only_fields: {annotations: {sensitivity: free_text}}
+  coverage: {annotations: {sensitivity: program}}
+  create_tm: {annotations: {sensitivity: personal}}
+  date_boundary_meaning: {annotations: {sensitivity: program}}
+  display_name: {annotations: {sensitivity: personal}}
+  dormancy_condition: {annotations: {sensitivity: program}}
+  dormant_days: {annotations: {sensitivity: transaction}}
+  ed_dt: {annotations: {sensitivity: transaction}}
+  effective_date: {annotations: {sensitivity: transaction}}
+  eligible: {annotations: {sensitivity: aggregate}}
+  eligible_count: {annotations: {sensitivity: aggregate}}
+  empty_candidates: {annotations: {sensitivity: program}}
+  end_exclusive: {annotations: {sensitivity: program}}
+  evidence_id: {annotations: {sensitivity: internal_id}}
+  excluded_member_ids: {annotations: {sensitivity: internal_id}}
+  expiry_date: {annotations: {sensitivity: transaction}}
+  field: {annotations: {sensitivity: program}}
+  financial_bucket_hits: {annotations: {sensitivity: aggregate}}
+  financial_meaning: {annotations: {sensitivity: free_text}}
+  financial_quarantine_review: {annotations: {sensitivity: program}}
+  financial_status: {annotations: {sensitivity: transaction}}
+  follow_up_owners: {annotations: {sensitivity: program}}
+  follow_up_requirements: {annotations: {sensitivity: program}}
+  gross_cents: {annotations: {sensitivity: transaction}}
+  hy_id: {annotations: {sensitivity: internal_id}}
+  identity: {annotations: {sensitivity: personal}}
+  identity_status: {annotations: {sensitivity: personal}}
+  identity_verified: {annotations: {sensitivity: program}}
+  join_dt: {annotations: {sensitivity: personal}}
+  last_effective_purchase: {annotations: {sensitivity: transaction}}
+  lv: {annotations: {sensitivity: personal}}
+  masked_mobiles: {annotations: {sensitivity: personal}}
+  matches: {annotations: {sensitivity: program}}
+  member_excluded: {annotations: {sensitivity: program}}
+  member_id: {annotations: {sensitivity: internal_id}}
+  member_ids: {annotations: {sensitivity: internal_id}}
+  member_not_excluded: {annotations: {sensitivity: program}}
+  members: {annotations: {sensitivity: program}}
+  message: {annotations: {sensitivity: free_text}}
+  metric_values: {annotations: {sensitivity: transaction}}
+  metrics_whose_conditions_hold_at_zero: {annotations: {sensitivity: program}}
+  missing: {annotations: {sensitivity: free_text}}
+  mobile: {annotations: {sensitivity: personal}}
+  mode: {annotations: {sensitivity: program}}
+  name: {annotations: {sensitivity: personal}}
+  names: {annotations: {sensitivity: personal}}
+  net_sales_cents: {annotations: {sensitivity: transaction}}
+  nm: {annotations: {sensitivity: personal}}
+  no_pending_operational_verification: {annotations: {sensitivity: program}}
+  operational_excluded_count: {annotations: {sensitivity: aggregate}}
+  order_id: {annotations: {sensitivity: internal_id}}
+  ordered_at: {annotations: {sensitivity: transaction}}
+  orders: {annotations: {sensitivity: transaction}}
+  owner: {annotations: {sensitivity: free_text}}
+  page: {annotations: {sensitivity: program}}
+  paid_cents: {annotations: {sensitivity: transaction}}
+  pay_amt: {annotations: {sensitivity: transaction}}
+  pending_verifications: {annotations: {sensitivity: program}}
+  policy: {annotations: {sensitivity: program}}
+  pos_member_id: {annotations: {sensitivity: internal_id}}
+  presentation_scope: {annotations: {sensitivity: program}}
+  provenance: {annotations: {sensitivity: program}}
+  purchase_amount: {annotations: {sensitivity: transaction}}
+  quantity: {annotations: {sensitivity: transaction}}
+  question: {annotations: {sensitivity: free_text}}
+  quote: {annotations: {sensitivity: free_text}}
+  range_notice: {annotations: {sensitivity: program}}
+  raw: {annotations: {sensitivity: free_text}}
+  raw_value: {annotations: {sensitivity: free_text}}
+  reason: {annotations: {sensitivity: free_text}}
+  recency_condition: {annotations: {sensitivity: program}}
+  recent_effective_purchase_present: {annotations: {sensitivity: program}}
+  recent_purchase_coverage_complete: {annotations: {sensitivity: program}}
+  recommendation_allowed: {annotations: {sensitivity: program}}
+  recommendation_context: {annotations: {sensitivity: personal}}
+  recommendation_context_purpose: {annotations: {sensitivity: program}}
+  recommendation_decision: {annotations: {sensitivity: program}}
+  refund_cents: {annotations: {sensitivity: transaction}}
+  reg_dev: {annotations: {sensitivity: personal}}
+  reg_shop: {annotations: {sensitivity: internal_id}}
+  registered_at: {annotations: {sensitivity: personal}}
+  registered_before_exclusive: {annotations: {sensitivity: program}}
+  registered_from: {annotations: {sensitivity: program}}
+  registered_store: {annotations: {sensitivity: internal_id}}
+  registered_stores: {annotations: {sensitivity: internal_id}}
+  registration_unknown_company_people: {annotations: {sensitivity: aggregate}}
+  requested_channel: {annotations: {sensitivity: program}}
+  restriction_evidence: {annotations: {sensitivity: free_text}}
+  result: {annotations: {sensitivity: program}}
+  result_scope: {annotations: {sensitivity: program}}
+  returned: {annotations: {sensitivity: aggregate}}
+  scope: {annotations: {sensitivity: program}}
+  selected_channel_has_no_known_restriction: {annotations: {sensitivity: program}}
+  selection: {annotations: {sensitivity: program}}
+  semantics: {annotations: {sensitivity: program}}
+  sms: {annotations: {sensitivity: program}}
+  snapshot_token: {annotations: {sensitivity: internal_id}}
+  some_source_account_not_excluded: {annotations: {sensitivity: program}}
+  source_field: {annotations: {sensitivity: program}}
+  source_file: {annotations: {sensitivity: program}}
+  source_id: {annotations: {sensitivity: internal_id}}
+  source_identity_and_registration: {annotations: {sensitivity: program}}
+  source_ids: {annotations: {sensitivity: internal_id}}
+  source_row: {annotations: {sensitivity: program}}
+  sources: {annotations: {sensitivity: program}}
+  sql: {annotations: {sensitivity: program}}
+  src_ch: {annotations: {sensitivity: personal}}
+  st_dt: {annotations: {sensitivity: transaction}}
+  start: {annotations: {sensitivity: program}}
+  stat: {annotations: {sensitivity: personal}}
+  status: {annotations: {sensitivity: program}}
+  stop_date: {annotations: {sensitivity: transaction}}
+  stop_dt: {annotations: {sensitivity: transaction}}
+  store_id: {annotations: {sensitivity: internal_id}}
+  store_ids: {annotations: {sensitivity: internal_id}}
+  store_query_omits_unknown_registration: {annotations: {sensitivity: program}}
+  store_scope: {annotations: {sensitivity: program}}
+  system: {annotations: {sensitivity: program}}
+  tag: {annotations: {sensitivity: free_text}}
+  telephone: {annotations: {sensitivity: program}}
+  threshold_days: {annotations: {sensitivity: program}}
+  tier: {annotations: {sensitivity: personal}}
+  tiers: {annotations: {sensitivity: program}}
+  topic: {annotations: {sensitivity: program}}
+  total: {annotations: {sensitivity: aggregate}}
+  unit: {annotations: {sensitivity: program}}
+  units: {annotations: {sensitivity: program}}
+  unknown: {annotations: {sensitivity: aggregate}}
+  unknown_members: {annotations: {sensitivity: internal_id}}
+  unresolved_sources: {annotations: {sensitivity: internal_id}}
+  value: {annotations: {sensitivity: free_text}}
+  values: {annotations: {sensitivity: free_text}}
+  versions: {annotations: {sensitivity: program}}
+  window: {annotations: {sensitivity: program}}
+  zero_value_members_omitted: {annotations: {sensitivity: program}}

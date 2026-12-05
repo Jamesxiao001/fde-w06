@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "nonexistent_store": true,
+    "legal_empty_ui": true,
+    "get_member_nonexistence": true,
+    "member_relations_nonexistence": true,
+    "cross_store_orders": true,
+    "recent_purchase": true,
+    "multi_registration": true,
+    "unattributed_card": true,
+    "binding_and_integrity": true,
+    "pending_customer_review": true
+  },
+  "copies": {
+    "runs": {
+      "files": 56,
+      "hits": 0,
+      "raw_metric_files": 0
+    },
+    "metric-runs": {
+      "files": 97,
+      "hits": 0,
+      "raw_metric_files": 0
+    },
+    "checkpoints": {
+      "rows": 264,
+      "hits": 0
+    },
+    "writes": {
+      "rows": 1440,
+      "hits": 0
+    }
+  },
+  "temp_or_exports": 0,
+  "remaining_matrix_temp_dirs": 0,
+  "integrity": {
+    "binding_files": 18,
+    "backups": 7,
+    "protected_files": 74
+  },
+  "order_counts": {
+    "hq": 31,
+    "authorized": 18
+  },
+  "card_counts": {
+    "hq": 1,
+    "authorized": 0
+  },
+  "empty_ui_before": {
+    "direct_pass": true,
+    "ui_pass": false,
+    "direct_total": 0,
+    "ui_total": null
+  },
+  "matrix_before_ui_fix": {
+    "rows": 33,
+    "direct_pass": 33,
+    "model_residual_rows": [],
+    "log_residual_rows": [],
+    "missing_field_rows": [],
+    "agent_pass": 32,
+    "agent_request_residual_rows": []
+  }
+}

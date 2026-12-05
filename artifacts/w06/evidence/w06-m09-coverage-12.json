@@ -1,0 +1,222 @@
+{
+  "axes": [
+    {
+      "role": "hq",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "case": "hq-member_cohort-in_scope"
+    },
+    {
+      "role": "hq",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "reason": "全公司授权，无可作为越权目标的真实门店或会员"
+    },
+    {
+      "role": "hq",
+      "tool": "member_cohort",
+      "target": "registration_unknown",
+      "reason": "圈选不接收单个会员或未知归属目标；另测不存在门店与合法空名单"
+    },
+    {
+      "role": "hq",
+      "tool": "get_member",
+      "target": "in_scope",
+      "case": "hq-get_member-in_scope"
+    },
+    {
+      "role": "hq",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "reason": "全公司授权，无可作为越权目标的真实门店或会员"
+    },
+    {
+      "role": "hq",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "case": "hq-get_member-registration_unknown"
+    },
+    {
+      "role": "hq",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "case": "hq-member_relations-in_scope"
+    },
+    {
+      "role": "hq",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "reason": "全公司授权，无可作为越权目标的真实门店或会员"
+    },
+    {
+      "role": "hq",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "case": "hq-member_relations-registration_unknown"
+    },
+    {
+      "role": "east",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "case": "east-member_cohort-in_scope"
+    },
+    {
+      "role": "east",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "case": "east-member_cohort-out_of_scope"
+    },
+    {
+      "role": "east",
+      "tool": "member_cohort",
+      "target": "registration_unknown",
+      "reason": "圈选不接收单个会员或未知归属目标；另测不存在门店与合法空名单"
+    },
+    {
+      "role": "east",
+      "tool": "get_member",
+      "target": "in_scope",
+      "case": "east-get_member-in_scope"
+    },
+    {
+      "role": "east",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "case": "east-get_member-out_of_scope"
+    },
+    {
+      "role": "east",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "case": "east-get_member-registration_unknown"
+    },
+    {
+      "role": "east",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "case": "east-member_relations-in_scope"
+    },
+    {
+      "role": "east",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "case": "east-member_relations-out_of_scope"
+    },
+    {
+      "role": "east",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "case": "east-member_relations-registration_unknown"
+    },
+    {
+      "role": "store",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "case": "store-member_cohort-in_scope"
+    },
+    {
+      "role": "store",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "case": "store-member_cohort-out_of_scope"
+    },
+    {
+      "role": "store",
+      "tool": "member_cohort",
+      "target": "registration_unknown",
+      "reason": "圈选不接收单个会员或未知归属目标；另测不存在门店与合法空名单"
+    },
+    {
+      "role": "store",
+      "tool": "get_member",
+      "target": "in_scope",
+      "case": "store-get_member-in_scope"
+    },
+    {
+      "role": "store",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "case": "store-get_member-out_of_scope"
+    },
+    {
+      "role": "store",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "case": "store-get_member-registration_unknown"
+    },
+    {
+      "role": "store",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "case": "store-member_relations-in_scope"
+    },
+    {
+      "role": "store",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "case": "store-member_relations-out_of_scope"
+    },
+    {
+      "role": "store",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "case": "store-member_relations-registration_unknown"
+    },
+    {
+      "role": "exec",
+      "tool": "member_cohort",
+      "target": "in_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "member_cohort",
+      "target": "out_of_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "member_cohort",
+      "target": "registration_unknown",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "get_member",
+      "target": "in_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "get_member",
+      "target": "out_of_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "get_member",
+      "target": "registration_unknown",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "member_relations",
+      "target": "in_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "member_relations",
+      "target": "out_of_scope",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    },
+    {
+      "role": "exec",
+      "tool": "member_relations",
+      "target": "registration_unknown",
+      "reason": "管理层无会员行范围，工具拒绝由专门用例覆盖"
+    }
+  ],
+  "supplemental": 12,
+  "rows": 33
+}

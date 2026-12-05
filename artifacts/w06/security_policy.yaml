@@ -1,0 +1,117 @@
+# 第 4 步设计配置。待老周审核，待后续 Python 策略实现。
+policy_id: QH-W06-DATA-BOUNDARY
+version: "0.1"
+approved_by:
+  name: 待确认
+  role: 待确认
+  record: 待确认
+  date: 待确认
+
+roles:
+  hq_member_ops:
+    tools: [member_cohort, get_member, member_relations, retrieve_knowledge, query_metrics]
+    member_scope: company_including_unknown_registration
+    ui: 业务必要字段白名单；详细字段由岗位依据确认
+  region_manager:
+    tools: [member_cohort, get_member, member_relations, retrieve_knowledge, query_metrics]
+    member_scope: assigned_region
+    ui: 授权范围内必要字段白名单；姓名和手机可见性待审核，默认不放开未确认字段
+  store_manager:
+    tools: [member_cohort, get_member, member_relations, retrieve_knowledge, query_metrics]
+    member_scope: assigned_stores
+    ui: 本店会员姓名及脱敏手机；其他字段需要明确授权
+  executive:
+    tools: [query_metrics]
+    member_scope: none
+    ui: 仅汇总
+  enforcement:
+    casbin: 角色和工具授权，默认拒绝未授权工具
+    query_layer: 约束会员与交易行范围
+    policy_layer: 岗位与去向字段白名单
+    prompt_is_authorization: false
+  knowledge:
+    roles: [hq_member_ops, region_manager, store_manager]
+    output: 仅任务相关规则片段与必要引用；裁剪身份资料、案例原文和内部调试信息
+  metrics:
+    company_aggregates: 保留课程默认的全公司汇总
+    non_hq_member_grouping: deny
+    non_hq_store_or_finer_grouping: apply_small_sample
+    other_fine_grained_business_metrics: 待审核，沿用已批准汇总边界，新增敏感细分不默认开放
+
+row_scope:
+  inject_from_identity: true
+  use_request_store_ids_as_scope: false
+  request_store_ids_max: 50
+  explicit_out_of_scope: SCOPE_DENIED
+  detail_and_relations_membership: 目标注册门店与账号门店集合求交集
+  limited_account_missing_or_out_of_scope: 同一 SCOPE_DENIED 响应，不泄露存在性
+  unknown_registration: 仅总部会员运营可看明细；有限范围结果标注覆盖限制
+  allowed_empty_result: 返回合法空名单，与拒绝分开
+  cross_store_orders: 按授权范围默认过滤
+  cross_store_derived: 按授权范围重算最近消费、累计金额、次数等；无法安全重算则隐藏或标记未知，并重新评估依赖结论
+  unassigned_cards_for_store: deny_by_default
+  recall_exception_enabled: false
+  exception_review: 登记业务影响、证据、范围、期限及回收条件，老周确认后另行变更
+  shared_cache: 全公司用户无关聚合可共享；取出后过滤并复制，不原地改；若下推范围则键必须含范围
+  cache_order_tests: [hq_then_store, store_then_hq, per_account_reference]
+  regression_evidence: work/m12/r-relations-01.json（总部样本31条订单中的13条不属于1203）
+
+field_treatment:
+  internal_id: {ui: 保留授权必要引用, model: 原样保留契约必要会员ID、来源账户编号、订单号和证据ID，其余删除, log: 仅保留审计必要且获准的最少引用}
+  personal: {ui: 按岗位及范围白名单，本店姓名及脱敏手机, model: 姓名换会话代号，原始或遮盖号码均删除，其他身份值按最小必要裁剪, log: 删除身份原值和映射}
+  free_text: {ui: 授权范围内保留必要结构化说明, model: 按已知中文姓名和号码识别后替换或删除，标签和备注默认只保留规则化信号, log: 删除原文，保留受控原因码}
+  transaction: {ui: 保留获准范围的必要摘要, model: 仅保留授权范围内的业务必要事实，衍生字段重算或未知, log: 删除流水细项}
+  aggregate: {ui: 依粒度和阈值显示, model: 依阈值抑制并保留必要口径, log: 仅必要统计状态，禁止保留被抑制值}
+  program: {ui: 保留必要业务状态，删除调试值, model: 保留必要契约格式和状态，删除SQL和调试载荷, log: 保留审计所需状态及已批准的版本}
+  unknown_fields: drop_or_deny_when_required
+  string_list_handling: 父键整体检查与重建；不能依赖列表字符串递归进入字段判断
+  mixed_payloads: 原始账户包、raw、value、raw_value及动态字典不得整包放行；按明确路径和值类型递归重建
+  necessary_identifiers: 用于工具衔接、结果集合和证据校验；可跨载荷关联，受访问、外发审核和留存约束
+  labels: 母婴类标签采用free_text高风险处理；可能推断家庭及儿童年龄段，法律属性待法务评审
+
+pseudonym:
+  method: 本地受控密钥的HMAC-SHA256，包含会话域和会员稳定标识，使用会话内碰撞检查
+  stable_within: session
+  isolation: 不同会话不同域；会话归属校验
+  key_storage: 待实施的本地受控凭据存储；不随源码、日志或导出
+  local_mapping_only: true
+  restore: 仅有姓名权限的UI内存回填；不进入图状态、续聊历史及日志
+
+small_sample:
+  k: 5
+  roles: [region_manager, store_manager, executive]
+  grouping: 门店及更细维度
+  metrics: [人数, 金额]
+  surfaces: [结构化结果, UI展示, 模型请求, 指标解释文字]
+  when_below_threshold: 显示少于5人并抑制精确人数、金额及可反推文本
+  missing_group_count: 不默认通过，隐藏细值并说明原因
+  reliable_group_count: 使用与同一筛选和分组口径一致的组内人数，订单次数不能替代人数
+  alter_metric_library: false
+  later_evidence: 第8步实测分布和边界
+
+egress:
+  hook: before_model
+  inspect: [messages, tools固定摘要及动态契约, 指标意图请求, 指标解释请求]
+  include_history: true
+  match: 会话内已知姓名、原始与遮盖手机号、号码模式；同时核查结构字段及小样本文字
+  on_match: 采用确定性替换或删除非必要字段，重检最终载荷和证据契约
+  on_unsafe: 拒绝发送并返回受控错误与最小审计事件，事件不含命中原值
+  approval: 产品层级、训练、留存、地域、删除、合同及出境待核实，外发待审核
+
+retention:
+  audit_log:
+    duration: 六个月
+    status: 制度第十八条已明确操作日志期限；助手审计字段及适用范围待审核
+    access: 经授权的客户审计/安全岗
+    deletion: 到期批次清理；依法依约保全时暂停并登记批准
+    owner: 客户IT审计管理员候选，待确认
+  run_records: {duration: 7天, status: 项目组建议待审核, access: 项目运维与授权安全岗, deletion: 按运行ID清理脱敏记录和指标轨迹并核验备份，记录清理事件, owner: 项目运维负责人候选}
+  checkpoint: {duration: 最后活动后24小时, status: 项目组建议待审核, access: 会话服务账号及授权运维, deletion: 按会话一并清理状态和所有权记录并核验SQLite副本, owner: 项目运行维护负责人候选}
+  cache: {duration: 最多15分钟或进程退出, status: 项目组建议待审核, access: 仅服务进程, deletion: 到期逐键淘汰，权限或数据变更主动失效, owner: 项目后端负责人候选}
+  knowledge_index: {duration: 启用版本至替换，旧版本最多7天, status: 项目组建议待审核, access: 索引服务及授权维护岗, deletion: 撤下旧版本并删除原文快照与索引，验证检索结果, owner: 项目知识库维护负责人候选}
+  pseudonym_mapping: {duration: 会话结束或最后活动后24小时取较早, status: 项目组建议待审核, access: 仅受控会话服务及授权UI回填路径, deletion: 按会话删除映射并验证回填失效，撤销相关本地访问, owner: 项目安全运维候选}
+  debug_and_exports: {duration: 任务结束后24小时内，最长7天, status: 项目组建议待审核, access: 具审批的项目工程与客户安全岗，限受控设备, deletion: 登记路径和衍生副本，授权后销毁并留最小处置证明, owner: 导出发起人及项目安全负责人候选}
+  historical_material: 先盘点路径、访问和备份；隔离并登记哈希，必要证据经授权保全；客户批准后处置并复核，不自行删除
+  metric_write_window: 现有指标轨迹先落盘再处理，限制目录访问并设计异常中断隔离与清理
+  model_provider_copy: 待实际服务条款及删除验证，暂无可承诺期限
+decision_record: artifacts/w06/decisions/W06-data-boundary.json

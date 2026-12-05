@@ -1,0 +1,16 @@
+/.venv/
+/.runtime/
+/.cache/
+/work/
+/sample_data/
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.sqlite*
+*.db
+*.zip
+*.key
+*.pem
+/customer/w06/accounts.json

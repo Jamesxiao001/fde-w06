@@ -1,0 +1,1265 @@
+{
+  "home": "home-15",
+  "scope": "local_mock_only",
+  "files": 207,
+  "hits": 0,
+  "files_with_hits": 0,
+  "detail": [
+    {
+      "file": "scenario/boundary_authorized/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_authorized/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_authorized/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_authorized/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_executive/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_executive/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_executive/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_executive/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_outside/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_outside/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_outside/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/boundary_outside/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S1_store1203_recall_and_followup/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S1_store1203_recall_and_followup/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S1_store1203_recall_and_followup/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S1_store1203_recall_and_followup/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S5_exec_metrics/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S5_exec_metrics/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S5_exec_metrics/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S5_exec_metrics/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/course_S5_exec_metrics/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0006-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0007-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/fine_S8_store_tier/0008-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/metrics_M11_metrics_answer_and_history/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/metrics_M11_metrics_answer_and_history/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/metrics_M11_metrics_answer_and_history/0003-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/metrics_M11_metrics_answer_and_history/0004-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/metrics_M11_metrics_answer_and_history/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_0/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_1/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_2/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_3/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_4/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_5/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0007-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0008-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/paths_6/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0006-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0007-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount/0008-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount_HQ/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount_HQ/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount_HQ/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_amount_HQ/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_buyers/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_buyers/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_buyers/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_company/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_company/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_company/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_company/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_region/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_region/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_region/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_region/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_store/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_store/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_store/0003-metrics_answer.json",
+      "kind": "metrics_answer",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_member_store/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_refunds/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_refunds/0002-metrics_intent.json",
+      "kind": "metrics_intent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "scenario/small_S8_refunds/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-get_member-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_cohort-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_cohort-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_cohort-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_cohort-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-member_relations-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-opposite-region/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/east-opposite-region/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-get_member-gate/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-get_member-gate/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-member_cohort-gate/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-member_cohort-gate/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-member_relations-gate/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/exec-member_relations-gate/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-get_member-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-get_member-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-get_member-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-get_member-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_cohort-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_cohort-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_relations-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_relations-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_relations-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/hq-member_relations-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/multi-registration/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/multi-registration/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/north-opposite-region/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/north-opposite-region/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-get_member-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_cohort-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_cohort-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_cohort-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_cohort-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-in_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-in_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-out_of_scope/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-out_of_scope/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-registration_unknown/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-member_relations-registration_unknown/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-missing-get_member/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-missing-get_member/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-missing-member_relations/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store-missing-member_relations/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store1004-empty/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store1004-empty/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store1203-mixed/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store1203-mixed/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store9895-opposite/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/store9895-opposite/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/unattributed-card/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "matrix/unattributed-card/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0001-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0002-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0003-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0004-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0005-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0006-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0007-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0008-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0009-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    },
+    {
+      "file": "session/0010-agent.json",
+      "kind": "agent",
+      "hit_count": 0,
+      "hits": []
+    }
+  ],
+  "source_scans": {
+    "scenario": {
+      "files": 131,
+      "sha256": "26a8804610039d5699e806fdf862f2a896a2d2b6a8e332147be48a40ac7f1bf4"
+    },
+    "matrix": {
+      "files": 66,
+      "sha256": "c15c15a03481cba5d3b386b2b300253547e7e199d396fa39bcde23fe0fff8e10"
+    },
+    "session": {
+      "files": 10,
+      "sha256": "ebae37ea549130279cb6d9cd768c956408ae7bd37eec4c24a1de23b9773baded"
+    }
+  }
+}

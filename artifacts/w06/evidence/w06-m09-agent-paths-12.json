@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "authorized": true,
+    "spoofed_store": true,
+    "spoofed_exec": true,
+    "company_for_seven": true,
+    "member_metric_denied_for_three": true,
+    "fine_answers": true
+  },
+  "fine": [
+    {
+      "rows": 500,
+      "hidden": 313,
+      "protected_values": 0
+    },
+    {
+      "rows": 500,
+      "hidden": 313,
+      "protected_values": 0
+    }
+  ],
+  "reference_review": {
+    "packets": 197,
+    "recognized_typed_or_cited": 324,
+    "unconfirmed": 0
+  }
+}

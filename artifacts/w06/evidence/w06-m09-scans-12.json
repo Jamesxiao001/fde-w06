@@ -1,0 +1,17 @@
+{
+  "scenarios": {
+    "files": 131,
+    "files_with_hits": 0,
+    "hits": 0
+  },
+  "matrix_agent": {
+    "files": 66,
+    "files_with_hits": 0,
+    "hits": 0
+  },
+  "session_agent": {
+    "files": 10,
+    "files_with_hits": 0,
+    "hits": 0
+  }
+}
